@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nz-renewable-figures"
+version = "0.1.0"
+description = "Reproducible NZRA resource-drought figures and historical climate signals"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pandas>=2", "xarray>=2024.06", "matplotlib>=3.8", "netCDF4", "zarr>=2.16,<4", "dask[array]", "scipy", "pyarrow", "PyYAML"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

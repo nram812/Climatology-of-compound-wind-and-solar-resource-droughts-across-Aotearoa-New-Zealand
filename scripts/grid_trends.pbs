@@ -1,0 +1,11 @@
+#!/bin/bash
+#PBS -N renewable_trends
+#PBS -A YOUR_PROJECT_CODE
+#PBS -q shortq
+#PBS -l select=1:ncpus=4:mem=6gb
+#PBS -l walltime=00:30:00
+#PBS -j oe
+set -eu
+cd "$PBS_O_WORKDIR"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+exec "${FIGURE_PYTHON:-python}" scripts/grid_trends.py --workers 4

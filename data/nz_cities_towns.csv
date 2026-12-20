@@ -1,0 +1,33 @@
+asset_id,site_name,linz_place_name,resource,site_class,urban_tier,population_2026,linz_feat_type,linz_name_id,latitude,longitude,source_cell,nzra_latitude,nzra_longitude,region_id
+LINZ-URB-014,Whangārei,Whangārei,city,urban_centre,Large,56000,City,48143,-35.72472,174.31957,154442,-35.72,174.3255,R01
+LINZ-URB-009,Hibiscus Coast,Whangaparāoa,city,urban_centre,Large,69400,Town,48115,-36.63488,174.74804,151038,-36.638,174.75751,R02
+LINZ-URB-001,Auckland,Auckland,city,urban_centre,Major,1568800,City,15829,-36.85247,174.76225,150283,-36.854,174.75751,R02
+LINZ-URB-024,Pukekohe,Pukekohe,city,urban_centre,Medium,29400,Town,37042,-37.20306,174.90431,148493,-37.205,174.90601,R02
+LINZ-URB-005,Tauranga,Tauranga,city,urban_centre,Major,162100,City,41932,-37.6787,176.16734,144987,-37.6775,176.1615,R04
+LINZ-URB-004,Hamilton,Hamilton,city,urban_centre,Major,193000,City,22102,-37.78081,175.27292,143499,-37.7855,175.27049,R03
+LINZ-URB-028,Cambridge,Cambridge,city,urban_centre,Medium,23100,Town,17764,-37.89153,175.46861,141934,-37.8935,175.47301,R03
+LINZ-URB-013,Rotorua,Rotorua,city,urban_centre,Large,58800,City,38867,-38.13753,176.25236,137525,-38.1365,176.256,R04
+LINZ-URB-020,Gisborne,Gisborne,city,urban_centre,Large,37700,Town,21352,-38.66195,178.01902,127184,-38.663,178.02451,R05
+LINZ-URB-027,Taupō,Taupō,city,urban_centre,Medium,27200,Town,41913,-38.68623,176.07096,126527,-38.69,176.067,R04
+LINZ-URB-012,New Plymouth,New Plymouth,city,urban_centre,Large,59900,City,32238,-39.05602,174.08318,119453,-39.0545,174.0825,R06
+LINZ-URB-010,Napier,Napier,city,urban_centre,Large,66300,City,32121,-39.49262,176.91418,111855,-39.4865,176.9175,R05
+LINZ-URB-017,Hastings,Hastings,city,urban_centre,Large,49900,City,22316,-39.63897,176.84652,109514,-39.635,176.85001,R05
+LINZ-URB-019,Whanganui,Whanganui,city,urban_centre,Large,42800,City,7006,-39.93304,175.02795,105379,-39.932,175.0275,R06
+LINZ-URB-008,Palmerston North,Palmerston North,city,urban_centre,Large,80900,City,35161,-40.35566,175.61658,101582,-40.3505,175.62151,R07
+LINZ-URB-031,Levin,Levin,city,urban_centre,Medium,20400,Town,26477,-40.62038,175.28521,99455,-40.6205,175.284,R07
+LINZ-URB-022,Paraparaumu,Paraparaumu,city,urban_centre,Large,30100,Town,35448,-40.90641,175.00733,96616,-40.904,175.01401,R07
+LINZ-URB-029,Masterton,Masterton,city,urban_centre,Medium,22600,Town,29028,-40.95188,175.6613,95985,-40.958,175.662,R07
+LINZ-URB-018,Upper Hutt,Upper Hutt,city,urban_centre,Large,44600,Town,45237,-41.12454,175.06898,93712,-41.12,175.06799,R07
+LINZ-URB-011,Porirua,Porirua,city,urban_centre,Large,60000,City,36542,-41.13595,174.83765,93480,-41.1335,174.8385,R07
+LINZ-URB-006,Lower Hutt,Lower Hutt,city,urban_centre,Major,113600,City,26940,-41.2087,174.90617,92155,-41.2145,174.90601,R07
+LINZ-URB-016,Nelson,Nelson,city,urban_centre,Large,50600,City,32186,-41.27346,173.28235,91197,-41.2685,173.286,R08
+LINZ-URB-003,Wellington,Wellington,city,urban_centre,Major,207300,City,54686,-41.28557,174.77668,91045,-41.282,174.771,R07
+LINZ-URB-032,Richmond,Richmond,city,urban_centre,Medium,20100,Town,38469,-41.33917,173.18548,90022,-41.336,173.1915,R08
+LINZ-URB-023,Blenheim,Blenheim,city,urban_centre,Medium,29600,Town,16826,-41.51228,173.95789,87547,-41.5115,173.961,R08
+LINZ-URB-002,Christchurch,Christchurch,city,urban_centre,Major,410900,City,18448,-43.53097,172.63633,58978,-43.5365,172.638,R10
+LINZ-URB-021,Rolleston,Rolleston,city,urban_centre,Large,36300,Town,38754,-43.59071,172.37898,58060,-43.5905,172.3815,R10
+LINZ-URB-030,Ashburton,Ashburton,city,urban_centre,Medium,21600,Town,15776,-43.9054,171.74482,51969,-43.901,171.74699,R10
+LINZ-URB-025,Timaru,Timaru,city,urban_centre,Medium,29000,Town,44066,-44.39844,171.25519,42965,-44.4005,171.261,R10
+LINZ-URB-026,Queenstown,Queenstown,city,urban_centre,Medium,29000,Town,37643,-45.03226,168.66145,30228,-45.035,168.6555,R12
+LINZ-URB-007,Dunedin,Dunedin,city,urban_centre,Major,102400,City,20040,-45.87433,170.50348,12039,-45.872,170.505,R11
+LINZ-URB-015,Invercargill,Invercargill,city,urban_centre,Large,50900,City,23532,-46.42868,168.3616,2481,-46.4255,168.345,R12

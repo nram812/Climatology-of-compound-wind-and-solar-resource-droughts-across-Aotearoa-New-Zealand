@@ -1,0 +1,174 @@
+# Dataset registry and default directory roots.
+#
+# Paths are relative to this file. Copy config/paths.example.yaml to
+# config/paths.local.yaml (gitignored) to point at local NZRA, ERA5 and VCSN
+# archives without modifying tracked files. You can also specify an override
+# file via the RENEWABLE_PATHS_CONFIG environment variable.
+roots:
+  nzra: ../data/processed
+  interim: ../data/interim
+  raw: /path/to/nzra/sfc_variables/post_processed
+  local: ../data
+  era5: /path/to/era5
+  vcsn: /path/to/vcsn
+  inventory: ../data/infrastructure
+datasets:
+  regions: [nzra, nzra_reporting_regions.nc]
+  region_names: [nzra, nzra_reporting_region_summary.csv]
+  raw_u: [raw, "uwnd10m/nzra_uwnd10m_{stamp}-utc_ll.nc"]
+  raw_v: [raw, "vwnd10m/nzra_vwnd10m_{stamp}-utc_ll.nc"]
+  solar_hours: [interim, "hourly_solar/monthly/{month}.zarr"]
+  solar_reference: [interim, "hourly_solar/reference_monthly/month_{month:02d}.zarr"]
+  reference_daily: [nzra, nzra_empirical_clear_sky_reference.zarr]
+  input_manifest: [nzra, nzra_input_manifest.parquet]
+  hourly_counts: [local, hourly_counts.nc]
+  regional_cycle: [local, regional_cycle.csv]
+  grid_trends: [local, grid_trends.nc]
+  physical: [nzra, nzra_physical_metrics.nc]
+  daily: [nzra, nzra_physical_first_region_daily.nc]
+  core: [nzra, nzra_daily_core.zarr]
+  sites: [nzra, nzra_operating_region_members.parquet]
+  # July–June rainfall totals for wind, solar and hydro sites.
+  hydro: [nzra, nzra_site_rainfall_hydro_year.parquet]
+  wind_states: [nzra, nzra_physical_intermittency.nc]
+  solar_states: [nzra, nzra_solar_intermittency_metrics.nc]
+  wind_variability: [nzra, nzra_wind_hourly_intermittency_metrics.nc]
+  wind_sites: [nzra, nzra_wind_thresholds_sites.parquet]
+  solar_sites: [nzra, nzra_solar_intermittency_sites.parquet]
+  site_drought: [nzra, nzra_physical_site_drought.parquet]
+  site_daily: [nzra, nzra_site_daily.zarr]
+  duration: [nzra, nzra_physical_drought_duration_metrics.nc]
+  events: [nzra, nzra_physical_event_catalog.parquet]
+  widespread: [nzra, nzra_widespread_physical_drought_composites.nc]
+  widespread_events: [nzra, nzra_widespread_physical_event_catalog.parquet]
+  widespread_temperature: [local, widespread_temperature.nc]
+  widespread_rainfall: [local, widespread_rainfall.nc]
+  widespread_circulation: [local, widespread_circulation.nc]
+  widespread_era5: [local, widespread_era5.nc]
+  seasonal_peak_land: [local, seasonal_peak_land.nc]
+  seasonal_peak_era5: [local, seasonal_peak_era5.nc]
+  seasonal_island_anomalies: [local, seasonal_island_anomalies.csv]
+  seasonal_drought_frequency: [local, seasonal_drought_frequency.nc]
+  era5_synoptic: [era5, all_era5_hourly_data_updated.nc]
+  island_anomalies: [local, widespread_island_anomalies.csv]
+  timeline: [nzra, nzra_physical_drought_timeline.parquet]
+  pmf: [nzra, nzra_physical_affected_region_pmf.parquet]
+  dependence: [nzra, nzra_physical_region_dependence.nc]
+  compound: [nzra, nzra_physical_compound_region_dependence.nc]
+  vcsn: [nzra, nzra_vcsn_climatology_evaluation.nc]
+  vcsn_rainbc: [local, vcsn_climatology_rainbc.nc]
+  vcsn_metrics: [local, vcsn_climatology_metrics.csv]
+  vcsn_eval_points: [local, vcsn_evaluation_points.csv]
+  vcsn_daily_all: [local, vcsn_site_daily_all.parquet]
+  vcsn_daily_stats: [local, vcsn_site_daily_stats.csv]
+  vcsn_sites: [nzra, nzra_vcsn_site_daily_comparison.parquet]
+  vcsn_points: [nzra, nzra_vcsn_diagnostic_daily.parquet]
+  verified_sites: [local, verified_wind_solar_sites.csv]
+  verified_hydro_sites: [local, verified_hydro_sites.csv]
+  verified_hydro_rainfall: [local, verified_hydro_rainfall.parquet]
+  nz_cities_towns: [local, nz_cities_towns.csv]
+  verified_site_daily: [local, verified_site_daily.nc]
+  verified_site_climatology: [local, verified_site_climatology.parquet]
+  verified_site_drought: [local, verified_site_drought.parquet]
+  site_quantiles: [nzra, nzra_site_climatology.parquet]
+  cases: [nzra, nzra_physical_synoptic_cases.nc]
+
+  pairs: [nzra, nzra_physical_region_pair_rankings.parquet]
+  compound_pairs: [nzra, nzra_physical_compound_region_pairs.parquet]
+  output_events: [nzra, nzra_drought_event_catalog.parquet]
+  output_regions: [nzra, nzra_region_daily.zarr]
+  ea_manifest: [inventory, raw/infrastructure/manifest.json]
+  ea_fleet: [inventory, raw/infrastructure/20260702_DispatchedGenerationPlant.csv]
+  ea_nsp: [inventory, raw/infrastructure/20260725_NetworkSupplyPointsTable.csv]
+  ea_solar: [inventory, raw/infrastructure/SolarInstallationsByRegion.csv]
+  operating_assets: [inventory, processed/operating_assets.csv]
+  distributed_solar_regions: [inventory, processed/distributed_solar_regions.csv]
+  site_manifest: [nzra, nzra_site_extraction_manifest.parquet]
+
+# These records describe the snapshots used for the paper. Dataset keys above
+# resolve paths. The neighbouring repository supplies the inventory and NZRA.
+provenance:
+  southland_output:
+    scope: [s20_southland_output]
+    region: OIR-05
+    period: ["1990-01-01", "2018-12-31"]
+    sources: [output_events, output_regions, sites, site_manifest, core]
+    minimum_days: 3
+    thresholds: {wind: 0.10, solar: 0.05}
+    weather_cells: {wind: EA-ONS-031, solar: EA-DIST-15, compound: EA-ONS-031}
+    definition: >-
+      Select the persistent spell with the largest summed daily capacity-factor
+      shortfall across operating regions for each technology. Compound spells
+      require both deficits on every day and add the two shortfalls. OIR-05
+      combines Kaiwera Downs and White Hill by wind capacity and uses the
+      Southland distributed solar point. This is separate from reporting region R12.
+    model: >-
+      Daily NZRA potential output using a reference wind turbine with cut-in,
+      rated and cut-out speeds of 3, 12 and 25 m/s and a PV performance ratio of 0.86.
+  era5_synoptic:
+    scope: [v08_island_circulation, v13_island_circulation,
+            v13_island_circulation_summer, v13_island_circulation_winter]
+    source: ERA5 reanalysis, multi-variable regional archive
+    archive_bytes: 63940866080
+    archive_modified: "2021-12-13"
+    provenance_note: >-
+      The NetCDF history records ECMWF GRIB conversion. The DOIs identify the
+      corresponding Copernicus Climate Data Store (CDS) single-level and
+      pressure-level products.
+    coverage_utc: ["1981-01-01T00:00", "2021-03-01T18:00"]
+    grid_degrees: 0.25
+    interval_hours: 6  # Despite "hourly" in the local filename.
+    single_levels_doi: https://doi.org/10.24381/cds.adbb2d47
+    pressure_levels_doi: https://doi.org/10.24381/cds.bd0915c6
+    fields:
+      mslp: {quantity: mean sea-level pressure, input_units: Pa, output_units: hPa, factor: 0.01}
+      u_850: {quantity: eastward wind at 850 hPa, input_units: "m s**-1", output_units: "m s-1", factor: 1}
+      v_850: {quantity: northward wind at 850 hPa, input_units: "m s**-1", output_units: "m s-1", factor: 1}
+    study_days_nzst: ["1990-01-01", "2018-12-31"]
+    utc_offset_hours: 12
+    aggregation: Trapezoidal mean between consecutive fixed NZST midnights.
+    reference: Matching calendar-month means over the study days.
+    sampling: First day of maximum affected-region count per NZRA episode, equally weighted.
+    land_fields: NZRA 100 m wind speed, shortwave irradiance, 1.5 m air temperature and rainfall.
+    island_means: >-
+      Cosine-latitude weighting over the two main connected NZRA land masses
+      with diagonal neighbours. Smaller islands are excluded. ERA5 fields are
+      bilinearly interpolated to NZRA cells before averaging.
+    seasonal_sampling: Group annual-threshold episodes by NZST peak month, DJF for summer and JJA for winter.
+    derived: [widespread_era5, island_anomalies, seasonal_peak_era5, seasonal_peak_land, seasonal_island_anomalies]
+  infrastructure:
+    authority: Electricity Authority of New Zealand
+    retrieved_utc: "2026-07-28T04:21:40+00:00"
+    manifest: ea_manifest  # Archived URLs, byte counts and SHA-256 digests.
+    sources:
+      ea_fleet: electricity_authority_fleet
+      ea_nsp: electricity_authority_nsp
+      ea_solar: electricity_authority_distributed_solar
+    snapshot_note: Later releases can add plants or revise records. Proposed and pipeline assets are excluded.
+    extraction: Nearest eligible NZRA land cell for each inventory point.
+    extraction_manifest: site_manifest
+    hydro_extraction: hydro
+    solar_classes:
+      utility:
+        label: Utility-scale solar
+        id_prefix: EA-PHO-
+        inventory: operating_assets
+        sources: [ea_fleet, ea_nsp]
+        technology: Photovoltaic panels
+        coordinate_role: grid connection point fallback
+        entries: 14
+        distinct_cells: 10
+      distributed_region:
+        label: Distributed solar
+        id_prefix: EA-DIST-
+        inventory: distributed_solar_regions
+        sources: [ea_solar]
+        filters: {RegionType: REG_COUNCIL, MarketSegment: ALL}
+        coordinate_role: regional display centroid
+        coordinate_note: >-
+          One prescribed point per regional council area from REGION_CENTROIDS
+          in nz_renewables/infrastructure.py. Coordinates are neither individual
+          installations nor capacity-weighted centroids. The 16 areas differ
+          from the 12 NZRA reporting regions.
+        entries: 16
+        distinct_cells: 16

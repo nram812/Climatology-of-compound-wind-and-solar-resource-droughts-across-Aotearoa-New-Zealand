@@ -1,0 +1,21 @@
+#!/bin/bash
+#PBS -N nzra_consolidate
+#PBS -A YOUR_PROJECT_CODE
+#PBS -q normal
+#PBS -l select=1:ncpus=4:mem=64gb
+#PBS -l walltime=03:00:00
+#PBS -j oe
+#
+# Stage 1.3: Consolidate 348 monthly Zarr shards into nzra_daily_core.zarr.
+# Requires >20 GB RAM when rechunking full 29-year 1.5-km land grids.
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+
+export OMP_NUM_THREADS=1
+export OPENBLAS_NUM_THREADS=1
+
+PY="${PYTHON_BIN:-python}"
+for GROUP in wind solar rain synoptic core; do
+    "$PY" pipeline/01_daily_nzra/03_consolidate_daily.py --group "$GROUP"
+done

@@ -1,0 +1,216 @@
+\documentclass{iopjournal}
+
+\usepackage{amsfonts}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{pdflscape}
+\graphicspath{{images/}}
+
+\begin{document}
+
+\title{Supplementary material for: High-resolution climatology of compound wind and solar resource droughts across Aotearoa New Zealand}
+
+\author{Neelesh Rampal$^1$, Jono Conway$^1$, Nava Fedaeff$^1$, Amir A. S. Pirooz$^1$, Tristan Meyers$^1$, Peter B. Gibson$^1$, Doug Richardson$^{2,3}$, Alexander Geddes$^1$, Joshu Mountjoy$^1$}
+
+\affil{$^1$Earth Sciences New Zealand}
+\affil{$^2$ARC Centre of Excellence for 21st Century Weather, University of New South Wales, Sydney, Australia}
+\affil{$^3$Climate Change Research Centre, University of New South Wales, Sydney, Australia}
+
+\email{neelesh.rampal@earthsciences.nz}
+
+% Supplementary numbering
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\theequation}{S\arabic{equation}}
+
+\section*{Contents}
+\begin{itemize}
+\item Tables~S1--S4 list NZRA--VCSN comparison locations, wind-farm and utility-scale solar locations, hydroelectric context schemes, and 32 New Zealand urban areas with populations above 20,000.
+\item Figures~S1--S8 locate the sites and compare NZRA with VCSN.
+\item Figures~S9--S13 show site resources, seasonal cycles of wind, solar radiation and rainfall, operating conditions and variability.
+\item Figures~S14--S21 show annual and record longest spell lengths, site drought frequency, widespread circulation composites, Southland capacity-factor spells and drought extent.
+\item Figure~S22 shows seasonal inter-regional correlations.
+\end{itemize}
+Region numbers and abbreviations follow the reporting-region key in Figure~3 of the main text. Unless stated otherwise, national drought thresholds were calculated by pooling daily area-weighted means across all 12 reporting regions over 1990--2018 and taking the 25th percentile separately for 100-m wind speed (\(3.81~\mathrm{m\,s^{-1}}\)) and 24-hour mean surface downward shortwave irradiance (\(89.0~\mathrm{W\,m^{-2}}\)); compound droughts are days on which both conditions occur.
+\input{locations}
+\section{Evaluation sites and NZRA--VCSN comparisons}
+Figure~S2 compares national climatologies of wind speed, temperature, rainfall and downward shortwave radiation. Throughout the supplementary evaluation, VCSN rainfall uses the \texttt{rain\_bc} product, which has been bias-corrected to better represent high-elevation rainfall (\href{https://doi.org/10.1002/joc.2300}{Tait et al., 2012}). Figures~S3 and S4 compare daily conditions across all four variables at four wind-farm locations in 2011 and 2013: Harapaki in Hawke's Bay, Kaiwera Downs in eastern Southland, and Te Āpiti and Tararua (I--III) near the Manawatū Gorge. Figures~S5 and S6 cover the Central Plateau, Tararua Range, central Southern Alps and Fiordland high country. Figures~S7 and S8 show Auckland, Hamilton, Wellington, Christchurch and Dunedin. Figure~\ref{figS:locator} maps these locations. VCSN interpolates station observations to a grid at approximately 5-km spacing (\href{https://doi.org/10.1002/joc.1350}{Tait et al., 2006}; \href{https://doi.org/10.1002/joc.2300}{Tait et al., 2012}).
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth]{s27_site_locator.pdf}
+\caption{Locations used in the NZRA--VCSN comparisons and site climatologies. (a) Numbers identify the four wind farms, four high-elevation diagnostic points and five urban locations in Figures~S3--S8. Figure~S2 covers the national land grid. (b) Operating wind farms (19), utility-scale solar farms (22), hydroelectric schemes (31) and 32 New Zealand urban areas with populations above 20,000 from Stats~NZ estimates and the LINZ New Zealand Gazetteer.}
+\label{figS:locator}
+\end{figure}
+\clearpage
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.86\textwidth,height=0.84\textheight,keepaspectratio]{figS_nzra_vcsn_climatology_evaluation.pdf}
+\caption{NZRA climatology evaluated against VCSN over 1990--2018. Rows show 10-m wind speed, daily mean air temperature, annual rainfall (using VCSN \texttt{rain\_bc}, which is bias-corrected to better represent high-elevation rainfall) and 24-hour mean downward shortwave radiation. Columns show NZRA, VCSN interpolated to the NZRA land grid, and NZRA minus VCSN. Inset boxes on the bias column report spatial (pattern) Pearson correlation (\(r\)), root-mean-square error (RMSE) and mean bias (\(\Delta\), NZRA minus VCSN) computed across all 158,932 common NZRA land cells (stacking spatial grid points into a single dimension). VCSN climatologies were calculated on the native VCSN grid before bilinear interpolation, using the nearest finite VCSN land value only where a coastal stencil was incomplete.}
+\label{figS:vcsn-climatology}
+\end{figure}
+\clearpage
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth,height=0.68\textheight,keepaspectratio]{s02_wind_sites_2011.pdf}
+\caption{Seven-day centred means of daily 10-m wind speed, air temperature, downward shortwave radiation and precipitation (VCSN \texttt{rain\_bc}) from NZRA and VCSN at four wind-farm locations during 2011 (including sites commissioned after 2011). NZRA values are taken from the nearest valid land cell to each turbine-array medoid, and VCSN fields are bilinearly interpolated to the NZRA cell centres (using the nearest finite VCSN land value where a coastal stencil is incomplete). Annotations report raw daily Pearson correlation (\(r\)), RMSE and mean bias (\(\Delta\), NZRA minus VCSN).}
+\label{figS:vcsn-operating-2011}
+\end{figure}
+\clearpage
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth,height=0.68\textheight,keepaspectratio]{s03_wind_sites_2013.pdf}
+\caption{As Figure~\ref{figS:vcsn-operating-2011}, but for 2013 at Harapaki (39.19°S, 176.71°E), Kaiwera Downs (46.23°S, 169.02°E), Te Āpiti (40.30°S, 175.81°E) and Tararua (I--III; 40.34°S, 175.78°E). Lines show seven-day centred means; inset statistics report raw daily \(r\), RMSE and mean bias (\(\Delta\)).}
+\label{figS:vcsn-operating-2013}
+\end{figure}
+\clearpage
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth,height=0.68\textheight,keepaspectratio]{s04_high_elevation_2011.pdf}
+\caption{Raw daily NZRA and VCSN 10-m wind speed, air temperature, downward shortwave radiation and precipitation (VCSN \texttt{rain\_bc}) at selected high-elevation diagnostic points during 2011. Annotations report raw daily Pearson correlation (\(r\)), RMSE and mean NZRA-minus-VCSN difference (\(\Delta\)). The points are neither observing stations nor renewable-energy assets. Differences reflect mismatched grid elevation and limited observational constraint on station-interpolated VCSN fields in complex terrain.}
+\label{figS:vcsn-high-2011}
+\end{figure}
+\clearpage
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth,height=0.68\textheight,keepaspectratio]{s05_high_elevation_2013.pdf}
+\caption{As Supplementary Figure~\ref{figS:vcsn-high-2011}, but for 2013. Daily values are shown without temporal smoothing.}
+\label{figS:vcsn-high-2013}
+\end{figure}
+\clearpage
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{s06_urban_2011.pdf}
+\caption{Raw daily NZRA and VCSN 10-m wind speed, air temperature, downward shortwave radiation and precipitation (VCSN \texttt{rain\_bc}) at selected urban diagnostic points during 2011. Annotations report raw daily Pearson correlation (\(r\)), RMSE and mean NZRA-minus-VCSN difference (\(\Delta\)). These locations provide a stronger low-elevation benchmark than the high-elevation points because the VCSN station network is denser near populated areas; values remain gridded estimates rather than direct station observations.}
+\label{figS:vcsn-urban-2011}
+\end{figure}
+\clearpage
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{s07_urban_2013.pdf}
+\caption{As Supplementary Figure~\ref{figS:vcsn-urban-2011}, but for 2013. Daily values are shown without temporal smoothing.}
+\label{figS:vcsn-urban-2013}
+\end{figure}
+\clearpage
+\begin{landscape}
+\section{Resource climatology and operating conditions}
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth,height=0.76\textwidth,keepaspectratio]{s08_site_distributions.pdf}
+\caption{Resources at 19 operating wind farms, 22 utility-scale solar farms and 31 hydroelectric schemes, ordered by their median within each panel. Points mark the median and lines span the 10th to 90th percentiles of daily 100-m wind speed, daily mean irradiance or July--June rainfall totals (based on the 20 complete July--June years available for hydro sites). Labels give the site name and reporting-region code (Figure~3 of the main text). Region codes are Nth (Northland), Akl (Auckland), Wai (Waikato), BoP (Bay of Plenty--Central Plateau), GHB (Gisborne--Hawke's Bay), TMW (Taranaki--Manawatū--Whanganui), WWa (Wellington--Wairarapa), NTM (Nelson--Tasman--Marlborough), WCS (West-central South Island), Can (Canterbury), Ota (Otago) and Sth (Southland--Fiordland).}
+\label{figS:site-distributions}
+\end{figure}
+\end{landscape}
+\clearpage
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.95\textwidth,height=0.84\textheight,keepaspectratio]{s09_seasonal_resources.pdf}
+\caption{Seasonal climatology and monthly site cycles of 100-m wind speed, daily downward shortwave irradiance and daily rainfall over 1990--2018. (a--d) Seasonal mean 100-m wind speed and (e) monthly climatology across 19 operating wind farms (median and interquartile range, highlighting West Wind, Te Uku and Kaiwaikawe). (f--i) Seasonal mean 24-hour downward shortwave irradiance (including night-time zeros) and (j) monthly climatology across 22 utility-scale solar farms and 32 New Zealand urban areas with populations above 20,000 (highlighting Pukenui, Clandeboye and Invercargill). (k--n) Seasonal mean daily rainfall and (o) monthly climatology across 31 hydroelectric schemes (highlighting Manapōuri, Cobb and Benmore).}
+\label{figS:seasonal-resources}
+\end{figure}
+\clearpage
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth,height=0.65\textheight,keepaspectratio]{f04_05_operating_conditions.pdf}
+\caption{Wind and solar operating conditions over 1990--2018. (a--c) Percentage of half-hours with 100-m wind speed below \(3\), between \(3\) and \(25\), and between \(12\) and \(25~\mathrm{m\,s^{-1}}\), respectively. (e--g) Percentage of daylight hours with \(k_c=G/G_{99}<0.20\), \(0.20\leq k_c<0.80\), and \(k_c\geq0.80\), respectively. (d, h) Mean annual longest wind and solar lulls, in hours. Wind lulls are uninterrupted runs of half-hours below \(3~\mathrm{m\,s^{-1}}\); solar lulls are within-day runs of daylight hours with \(k_c<0.20\). Daylight hours are counted when the local near-clear-sky reference reaches \(100~\mathrm{W\,m^{-2}}\). The histograms show the distribution of each mapped quantity at 19 operating wind farms or 22 utility-scale solar farms.}
+\label{figS:operating}
+\end{figure}
+\clearpage
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{s30_operating_boxes.pdf}
+\caption{Spatial distributions of (a) wind half-hours in the 3--25~m\,s$^{-1}$ operating range, (b) daylight hours with intermediate irradiance ($0.20\leq G/G_{99}<0.80$) and (c) daylight hours with near-clear irradiance ($G/G_{99}\geq0.80$). Panels use tailored vertical scales to highlight contrasts across all NZRA land cells, 19 operating wind farms, 22 utility-scale solar farms and 32 New Zealand urban areas with populations above 20,000. Boxes show the interquartile range and median, diamonds show the mean, whiskers span the 5th to 95th percentiles, and labelled points mark selected wind farms and urban centres.}
+\label{figS:operating-boxes}
+\end{figure}
+\clearpage
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth,height=0.65\textheight,keepaspectratio]{f06_intermittency.pdf}
+\caption{Hour-to-hour variability of wind and solar resources. (a--c) Mean absolute change in 100-m wind speed between consecutive hours for the full year, summer (DJF) and winter (JJA). (d--f) As (a--c), but for the absolute change in the irradiance ratio $G/G_{99}$ between consecutive daylight hours; night-time and missing hours are not bridged.}
+\label{figS:intermittency}
+\end{figure}
+\clearpage
+\section{Resource droughts}
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.95\linewidth,height=0.78\textheight,keepaspectratio]{s15_annual_and_record_spells.pdf}
+\caption{Duration of wind, solar and compound droughts across New Zealand, 1990--2018. (a--c) Mean annual longest uninterrupted drought spell (days) at each 1.5-km land cell, where annual spells end at the end of each calendar year. (d--f) Longest uninterrupted drought spell over the full 29-year record (days), where spells may span calendar years; missing days end spells in both rows. Droughts are defined using the fixed annual thresholds (\(T_W=3.81~\mathrm{m\,s^{-1}}\), \(T_S=89.0~\mathrm{W\,m^{-2}}\)). Colour bars use a nonlinear power-law scaling (\(\gamma=0.66\)) to preserve contrast at shorter durations and are capped at 25, 85 and 14~days in (a--c) and at 55, 110 and 35~days in (d--f), respectively (triangles mark cells exceeding the upper limit; full-record grid-cell maxima reach 378~days for wind, 151~days for solar and 106~days for compound drought). Seasonal drought frequency and Land-versus-Sites distributions of mean annual longest spells are shown in Figure~5 of the main text.}
+\label{figS:annual-and-record-spells}
+\end{figure}
+\clearpage
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{s19_site_exposure.pdf}
+\caption{Annual wind- and solar-drought frequency at the NZRA extraction cell for (a) 19 operating wind farms, (b) 22 utility-scale solar farms and (c) all 32 New Zealand urban areas with populations above 20,000, 1990--2018. Each point shows the percentage of valid days with 100-m wind speed below 3.811~m\,s$^{-1}$ or daily mean irradiance below 89.04~W\,m$^{-2}$. All panels share the same percentage scale.}
+\label{figS:site-exposure}
+\end{figure}
+\clearpage
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth,height=0.78\textheight,keepaspectratio]{v13_island_circulation.pdf}
+\caption{As Figure~7 of the main text, but averaged across all widespread drought episodes over the full year for wind (\(n=1{,}324\)), solar (\(n=841\)) and compound (\(n=224\)) droughts. The final column shows rainfall as a percentage of the calendar-month normal. Inset values show North Island (NI) and South Island (SI) averages.}
+\label{figS:widespread-composites}
+\end{figure}
+\clearpage
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth,height=0.78\textheight,keepaspectratio]{v13_island_circulation_summer.pdf}
+\caption{As Supplementary Figure~\ref{figS:widespread-composites}, but for summer (DJF) episodes: wind (\(n=305\)), solar (\(n=81\)) and compound (\(n=1\), 17 February 2010).}
+\label{figS:widespread-summer}
+\end{figure}
+\clearpage
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth,height=0.78\textheight,keepaspectratio]{v13_island_circulation_autumn.pdf}
+\caption{As Supplementary Figure~\ref{figS:widespread-composites}, but for autumn (MAM) episodes: wind (\(n=380\)), solar (\(n=296\)) and compound (\(n=58\)).}
+\label{figS:widespread-autumn}
+\end{figure}
+\clearpage
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth,height=0.78\textheight,keepaspectratio]{v13_island_circulation_spring.pdf}
+\caption{As Supplementary Figure~\ref{figS:widespread-composites}, but for spring (SON) episodes: wind (\(n=249\)), solar (\(n=158\)) and compound (\(n=1\), 6 September 1992).}
+\label{figS:widespread-spring}
+\end{figure}
+\clearpage
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth,height=0.66\textheight,keepaspectratio]{s20_southland_output.pdf}
+\caption{Modelled potential output and daily weather in Southland, 1990--2018. Shading marks the spell with the largest cumulative capacity-factor (CF) shortfall for each type across all operating regions. Spells last at least three consecutive days below the dotted regional thresholds (wind CF $<0.10$, solar CF $<0.05$). Compound spells meet both criteria each day and sum both shortfalls. All three occurred in operating region OIR-05, which differs from reporting region R12. Regional wind CF combines Kaiwera Downs and White Hill by installed capacity. Regional solar CF uses the Southland distributed solar point. Grey curves and the lower four rows show the named NZRA cell, using the Kaiwera Downs connection point or the Southland solar point. The local and regional solar curves coincide in the middle column. CFs use a reference turbine with cut-in, rated and cut-out speeds of 3, 12 and 25~m\,s$^{-1}$ and a solar performance ratio of 0.86. Dates are in NZST.}
+\label{figS:event-environment}
+\end{figure}
+\clearpage
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth,height=0.65\textheight,keepaspectratio]{s10_extent_persistence.pdf}
+\caption{Spatial extent and persistence of regional droughts. (a) Monthly maximum number of the 12 reporting regions simultaneously in wind, solar or compound drought. (b) Distribution of the number of regions affected on winter (JJA) drought days, among days with at least one region in drought. (c) Duration and cumulative wind-speed deficit below the wind threshold for regional wind-drought events. (d) As (c), but for solar-drought events and the cumulative radiation deficit. Compound events are not assigned a single cumulative deficit because wind speed and radiation have different physical units.}
+\label{figS:drought-extent}
+\end{figure}
+\clearpage
+\section{Regional dependence}
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth,height=0.65\textheight,keepaspectratio]{s16_seasonal_dependence.pdf}
+\caption{Seasonal correlations between regional resource anomalies. Pearson correlations of daily regional (a--d) wind and (e--h) solar anomalies in DJF, MAM, JJA and SON, after removing the calendar-month climatology and a linear trend from each regional series. Figure~9 of the main text gives the corresponding annual values.}
+\label{figS:seasonal-correlations}
+\end{figure}
+\clearpage
+
+\end{document}

@@ -1,0 +1,55 @@
+group,site,variable,year,paired_days,correlation,nzra_minus_vcsn_mean
+high_elevation,Central Plateau high country,surface_downward_shortwave,2011,362,0.9010899899062554,7.994801738644173
+high_elevation,Central Plateau high country,surface_downward_shortwave,2013,362,0.9302362913796511,15.015484240832249
+high_elevation,Central Plateau high country,temperature,2011,362,0.9162426568089529,1.1591480950624244
+high_elevation,Central Plateau high country,temperature,2013,362,0.9125085841118478,1.3624921767092542
+high_elevation,Central Plateau high country,wind_speed_10m,2011,362,0.6793600158232138,2.1015535895995674
+high_elevation,Central Plateau high country,wind_speed_10m,2013,362,0.681984234990377,1.2775159955683335
+high_elevation,Central Southern Alps,surface_downward_shortwave,2011,362,0.9117526557040962,22.457563663055883
+high_elevation,Central Southern Alps,surface_downward_shortwave,2013,362,0.9326855179217911,33.56169025739912
+high_elevation,Central Southern Alps,temperature,2011,362,0.9073339176818245,-5.495066310819341
+high_elevation,Central Southern Alps,temperature,2013,362,0.9247139111267755,-4.60326769075341
+high_elevation,Central Southern Alps,wind_speed_10m,2011,362,0.6877972532660657,7.697016806562961
+high_elevation,Central Southern Alps,wind_speed_10m,2013,362,0.7604901948996293,7.158517646855413
+high_elevation,Fiordland high country,surface_downward_shortwave,2011,362,0.9257251872545071,28.618535057615837
+high_elevation,Fiordland high country,surface_downward_shortwave,2013,362,0.9107988321521799,24.41329147012194
+high_elevation,Fiordland high country,temperature,2011,362,0.9775294656694452,0.9598604065278618
+high_elevation,Fiordland high country,temperature,2013,362,0.9765511409178275,1.09625286291976
+high_elevation,Fiordland high country,wind_speed_10m,2011,362,0.6181835337555229,-1.6541931434889525
+high_elevation,Fiordland high country,wind_speed_10m,2013,362,0.7774254710192273,-0.6528796891151871
+high_elevation,Tararua Range,surface_downward_shortwave,2011,362,0.8950591027956185,-11.160125036265969
+high_elevation,Tararua Range,surface_downward_shortwave,2013,362,0.9360581004724218,-5.5389240907700685
+high_elevation,Tararua Range,temperature,2011,362,0.9417690778658763,-0.1835236944546357
+high_elevation,Tararua Range,temperature,2013,362,0.9594705654470854,-0.05337646652980404
+high_elevation,Tararua Range,wind_speed_10m,2011,362,0.7970851906003612,1.190698331232229
+high_elevation,Tararua Range,wind_speed_10m,2013,362,0.7868307415134667,1.4510157421148944
+urban,Auckland,surface_downward_shortwave,2011,362,0.9404612341985165,4.687266331351265
+urban,Auckland,surface_downward_shortwave,2013,362,0.9442688561525379,4.009059240804851
+urban,Auckland,temperature,2011,362,0.984578809347346,0.8041421036693931
+urban,Auckland,temperature,2013,362,0.9786512371913806,0.8152991869172997
+urban,Auckland,wind_speed_10m,2011,362,0.9376043354686987,-0.20860584961116643
+urban,Auckland,wind_speed_10m,2013,362,0.9113207174278242,-0.2954018336633292
+urban,Christchurch,surface_downward_shortwave,2011,362,0.942200096348326,13.10888587177129
+urban,Christchurch,surface_downward_shortwave,2013,362,0.9466507140058276,12.423455849536875
+urban,Christchurch,temperature,2011,362,0.9767958126442068,-0.29344050792040743
+urban,Christchurch,temperature,2013,362,0.9764477269507427,-0.4727672766585376
+urban,Christchurch,wind_speed_10m,2011,362,0.9132349610375818,-1.2391479955523053
+urban,Christchurch,wind_speed_10m,2013,362,0.8999819782507867,-1.2980032676820596
+urban,Dunedin,surface_downward_shortwave,2011,362,0.9357386296478394,5.888600033291137
+urban,Dunedin,surface_downward_shortwave,2013,362,0.9305513865446926,11.399550021682655
+urban,Dunedin,temperature,2011,362,0.9601445034179181,0.35038369531789537
+urban,Dunedin,temperature,2013,362,0.9603103193271242,0.41616694835009493
+urban,Dunedin,wind_speed_10m,2011,362,0.9332332954993505,-1.3662733959229612
+urban,Dunedin,wind_speed_10m,2013,362,0.8871777566145307,-1.2572843541097904
+urban,Hamilton,surface_downward_shortwave,2011,362,0.940291924152742,6.289864350419018
+urban,Hamilton,surface_downward_shortwave,2013,362,0.9457420681153952,16.57148205904671
+urban,Hamilton,temperature,2011,362,0.9831329526141888,0.26302329216214176
+urban,Hamilton,temperature,2013,362,0.9799077656703217,0.12278469359677141
+urban,Hamilton,wind_speed_10m,2011,362,0.9523520696980252,-0.061362529492509955
+urban,Hamilton,wind_speed_10m,2013,362,0.940828093928468,-0.07373140283052435
+urban,Wellington,surface_downward_shortwave,2011,362,0.947998540415662,5.9579110171913445
+urban,Wellington,surface_downward_shortwave,2013,362,0.9633337437787077,15.489621955386841
+urban,Wellington,temperature,2011,362,0.976582489498563,-0.32833086719829074
+urban,Wellington,temperature,2013,362,0.9767704017266052,-0.43012178536936724
+urban,Wellington,wind_speed_10m,2011,362,0.950349698210519,-3.387211938918625
+urban,Wellington,wind_speed_10m,2013,362,0.9555040227421306,-3.3347641079794634

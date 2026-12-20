@@ -1,0 +1,12 @@
+#!/bin/bash
+#PBS -N renewable_hours
+#PBS -A YOUR_PROJECT_CODE
+#PBS -q shortq
+#PBS -l select=1:ncpus=4:mem=8gb
+#PBS -l walltime=02:00:00
+#PBS -J 0-347%24
+#PBS -j oe
+set -eu
+cd "$PBS_O_WORKDIR"
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+exec "${FIGURE_PYTHON:-python}" scripts/hourly_counts.py --index "$PBS_ARRAY_INDEX" --workers 4

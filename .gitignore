@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.venv/
+data/monthly_counts/
+data/season_means/
+data/job_logs/
+*.partial.nc
+paper/*.aux
+paper/*.log
+paper/*.out
+figures/.render-*/

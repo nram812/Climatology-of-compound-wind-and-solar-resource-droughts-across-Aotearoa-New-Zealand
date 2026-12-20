@@ -1,0 +1,28 @@
+# Local filesystem path overrides (copy this file to config/paths.local.yaml).
+#
+# config/paths.local.yaml is listed in .gitignore so machine-specific archive
+# locations are never committed to Git. Relative paths are resolved from the
+# config/ directory. You may also point to an override file in any location by
+# setting the environment variable RENEWABLE_PATHS_CONFIG.
+
+roots:
+  # Raw 30-minute NZRA surface NetCDF archive (uwnd10m/, vwnd10m/, solar/, ...)
+  raw: /path/to/nzra/sfc_variables/post_processed
+
+  # ERA5 6-hourly synoptic reanalysis archive (all_era5_hourly_data_updated.nc)
+  era5: /path/to/era5
+
+  # Daily Virtual Climate Station Network (VCSN) archive (including rain_bc)
+  vcsn: /path/to/vcsn
+
+  # Intermediate monthly shards and hourly solar/wind working stores
+  interim: ../data/interim
+
+  # Consolidated daily NZRA core Zarr store and derived analysis NetCDFs
+  nzra: ../data/processed
+
+  # Repository-local derived tables, site extractions and figure caches
+  local: ../data
+
+  # Optional raw Electricity Authority / LINZ / OSM reference files
+  inventory: ../data/infrastructure

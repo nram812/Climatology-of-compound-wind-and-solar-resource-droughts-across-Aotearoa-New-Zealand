@@ -1,0 +1,1741 @@
+metric,year,region,value,valid_days,region_name
+wind_speed_100m,1990,R01,4.9514747,364,Northland
+wind_speed_100m,1990,R02,5.2902226,364,Auckland
+wind_speed_100m,1990,R03,4.911918,364,Waikato
+wind_speed_100m,1990,R04,4.4625587,364,Bay of Plenty--Central Plateau
+wind_speed_100m,1990,R05,5.4451184,364,Gisborne--Hawke's Bay
+wind_speed_100m,1990,R06,5.242752,364,Taranaki--Manawatu--Whanganui
+wind_speed_100m,1990,R07,6.3864436,364,Wellington--Wairarapa
+wind_speed_100m,1990,R08,5.2856803,364,Nelson--Tasman--Marlborough
+wind_speed_100m,1990,R09,5.9769864,364,West Coast
+wind_speed_100m,1990,R10,5.6585464,364,Canterbury
+wind_speed_100m,1990,R11,5.959669,364,Otago
+wind_speed_100m,1990,R12,6.0933423,364,Southland--Fiordland
+wind_speed_100m,1991,R01,5.3159337,365,Northland
+wind_speed_100m,1991,R02,5.614171,365,Auckland
+wind_speed_100m,1991,R03,5.152751,365,Waikato
+wind_speed_100m,1991,R04,4.5832276,365,Bay of Plenty--Central Plateau
+wind_speed_100m,1991,R05,5.5274687,365,Gisborne--Hawke's Bay
+wind_speed_100m,1991,R06,5.294571,365,Taranaki--Manawatu--Whanganui
+wind_speed_100m,1991,R07,6.351556,365,Wellington--Wairarapa
+wind_speed_100m,1991,R08,5.139806,365,Nelson--Tasman--Marlborough
+wind_speed_100m,1991,R09,5.664237,365,West Coast
+wind_speed_100m,1991,R10,5.611213,365,Canterbury
+wind_speed_100m,1991,R11,5.6766376,365,Otago
+wind_speed_100m,1991,R12,5.6197853,365,Southland--Fiordland
+wind_speed_100m,1992,R01,5.5683565,366,Northland
+wind_speed_100m,1992,R02,5.687625,366,Auckland
+wind_speed_100m,1992,R03,5.085017,366,Waikato
+wind_speed_100m,1992,R04,4.6152053,366,Bay of Plenty--Central Plateau
+wind_speed_100m,1992,R05,5.6209917,366,Gisborne--Hawke's Bay
+wind_speed_100m,1992,R06,5.2981186,366,Taranaki--Manawatu--Whanganui
+wind_speed_100m,1992,R07,6.329239,366,Wellington--Wairarapa
+wind_speed_100m,1992,R08,5.149094,366,Nelson--Tasman--Marlborough
+wind_speed_100m,1992,R09,5.587106,366,West Coast
+wind_speed_100m,1992,R10,5.3664136,366,Canterbury
+wind_speed_100m,1992,R11,5.564899,366,Otago
+wind_speed_100m,1992,R12,5.6859717,366,Southland--Fiordland
+wind_speed_100m,1993,R01,5.052973,365,Northland
+wind_speed_100m,1993,R02,5.376964,365,Auckland
+wind_speed_100m,1993,R03,4.930428,365,Waikato
+wind_speed_100m,1993,R04,4.476208,365,Bay of Plenty--Central Plateau
+wind_speed_100m,1993,R05,5.367794,365,Gisborne--Hawke's Bay
+wind_speed_100m,1993,R06,5.11426,365,Taranaki--Manawatu--Whanganui
+wind_speed_100m,1993,R07,6.2173834,365,Wellington--Wairarapa
+wind_speed_100m,1993,R08,5.0840955,365,Nelson--Tasman--Marlborough
+wind_speed_100m,1993,R09,5.6691346,365,West Coast
+wind_speed_100m,1993,R10,5.4385614,365,Canterbury
+wind_speed_100m,1993,R11,5.7385707,365,Otago
+wind_speed_100m,1993,R12,5.926093,365,Southland--Fiordland
+wind_speed_100m,1994,R01,5.4386106,364,Northland
+wind_speed_100m,1994,R02,5.7013726,364,Auckland
+wind_speed_100m,1994,R03,5.225715,364,Waikato
+wind_speed_100m,1994,R04,4.7207456,364,Bay of Plenty--Central Plateau
+wind_speed_100m,1994,R05,5.8219805,364,Gisborne--Hawke's Bay
+wind_speed_100m,1994,R06,5.414699,364,Taranaki--Manawatu--Whanganui
+wind_speed_100m,1994,R07,6.531139,364,Wellington--Wairarapa
+wind_speed_100m,1994,R08,5.401301,364,Nelson--Tasman--Marlborough
+wind_speed_100m,1994,R09,5.9720936,364,West Coast
+wind_speed_100m,1994,R10,5.761474,364,Canterbury
+wind_speed_100m,1994,R11,5.9526396,364,Otago
+wind_speed_100m,1994,R12,6.094294,364,Southland--Fiordland
+wind_speed_100m,1995,R01,5.156542,363,Northland
+wind_speed_100m,1995,R02,5.3579497,363,Auckland
+wind_speed_100m,1995,R03,4.8437266,363,Waikato
+wind_speed_100m,1995,R04,4.456322,363,Bay of Plenty--Central Plateau
+wind_speed_100m,1995,R05,5.51713,363,Gisborne--Hawke's Bay
+wind_speed_100m,1995,R06,5.103182,363,Taranaki--Manawatu--Whanganui
+wind_speed_100m,1995,R07,6.3013434,363,Wellington--Wairarapa
+wind_speed_100m,1995,R08,5.1484184,363,Nelson--Tasman--Marlborough
+wind_speed_100m,1995,R09,5.8423543,363,West Coast
+wind_speed_100m,1995,R10,5.6318583,363,Canterbury
+wind_speed_100m,1995,R11,5.792771,363,Otago
+wind_speed_100m,1995,R12,5.803229,363,Southland--Fiordland
+wind_speed_100m,1996,R01,5.477582,366,Northland
+wind_speed_100m,1996,R02,5.619435,366,Auckland
+wind_speed_100m,1996,R03,5.0766907,366,Waikato
+wind_speed_100m,1996,R04,4.6382766,366,Bay of Plenty--Central Plateau
+wind_speed_100m,1996,R05,5.715946,366,Gisborne--Hawke's Bay
+wind_speed_100m,1996,R06,5.295756,366,Taranaki--Manawatu--Whanganui
+wind_speed_100m,1996,R07,6.3140264,366,Wellington--Wairarapa
+wind_speed_100m,1996,R08,5.0863233,366,Nelson--Tasman--Marlborough
+wind_speed_100m,1996,R09,5.5981812,366,West Coast
+wind_speed_100m,1996,R10,5.4481764,366,Canterbury
+wind_speed_100m,1996,R11,5.4835734,366,Otago
+wind_speed_100m,1996,R12,5.4472585,366,Southland--Fiordland
+wind_speed_100m,1997,R01,5.086589,365,Northland
+wind_speed_100m,1997,R02,5.3683667,365,Auckland
+wind_speed_100m,1997,R03,4.9093585,365,Waikato
+wind_speed_100m,1997,R04,4.507803,365,Bay of Plenty--Central Plateau
+wind_speed_100m,1997,R05,5.498626,365,Gisborne--Hawke's Bay
+wind_speed_100m,1997,R06,5.1659584,365,Taranaki--Manawatu--Whanganui
+wind_speed_100m,1997,R07,6.4116764,365,Wellington--Wairarapa
+wind_speed_100m,1997,R08,5.177653,365,Nelson--Tasman--Marlborough
+wind_speed_100m,1997,R09,5.763346,365,West Coast
+wind_speed_100m,1997,R10,5.59303,365,Canterbury
+wind_speed_100m,1997,R11,5.914863,365,Otago
+wind_speed_100m,1997,R12,6.0053225,365,Southland--Fiordland
+wind_speed_100m,1998,R01,5.20724,365,Northland
+wind_speed_100m,1998,R02,5.60275,365,Auckland
+wind_speed_100m,1998,R03,5.149867,365,Waikato
+wind_speed_100m,1998,R04,4.654269,365,Bay of Plenty--Central Plateau
+wind_speed_100m,1998,R05,5.65443,365,Gisborne--Hawke's Bay
+wind_speed_100m,1998,R06,5.325615,365,Taranaki--Manawatu--Whanganui
+wind_speed_100m,1998,R07,6.5281057,365,Wellington--Wairarapa
+wind_speed_100m,1998,R08,5.262996,365,Nelson--Tasman--Marlborough
+wind_speed_100m,1998,R09,5.9447064,365,West Coast
+wind_speed_100m,1998,R10,5.761058,365,Canterbury
+wind_speed_100m,1998,R11,6.1049604,365,Otago
+wind_speed_100m,1998,R12,6.2181535,365,Southland--Fiordland
+wind_speed_100m,1999,R01,4.956467,365,Northland
+wind_speed_100m,1999,R02,5.1564813,365,Auckland
+wind_speed_100m,1999,R03,4.623663,365,Waikato
+wind_speed_100m,1999,R04,4.259932,365,Bay of Plenty--Central Plateau
+wind_speed_100m,1999,R05,5.1871505,365,Gisborne--Hawke's Bay
+wind_speed_100m,1999,R06,4.892966,365,Taranaki--Manawatu--Whanganui
+wind_speed_100m,1999,R07,5.8004503,365,Wellington--Wairarapa
+wind_speed_100m,1999,R08,4.856148,365,Nelson--Tasman--Marlborough
+wind_speed_100m,1999,R09,5.4799123,365,West Coast
+wind_speed_100m,1999,R10,5.344915,365,Canterbury
+wind_speed_100m,1999,R11,5.5830345,365,Otago
+wind_speed_100m,1999,R12,5.6975875,365,Southland--Fiordland
+wind_speed_100m,2000,R01,5.1600313,366,Northland
+wind_speed_100m,2000,R02,5.444406,366,Auckland
+wind_speed_100m,2000,R03,4.9940224,366,Waikato
+wind_speed_100m,2000,R04,4.5485644,366,Bay of Plenty--Central Plateau
+wind_speed_100m,2000,R05,5.518596,366,Gisborne--Hawke's Bay
+wind_speed_100m,2000,R06,5.184307,366,Taranaki--Manawatu--Whanganui
+wind_speed_100m,2000,R07,6.2909484,366,Wellington--Wairarapa
+wind_speed_100m,2000,R08,5.098812,366,Nelson--Tasman--Marlborough
+wind_speed_100m,2000,R09,5.6961064,366,West Coast
+wind_speed_100m,2000,R10,5.568259,366,Canterbury
+wind_speed_100m,2000,R11,5.829576,366,Otago
+wind_speed_100m,2000,R12,5.9083223,366,Southland--Fiordland
+wind_speed_100m,2001,R01,5.0628433,365,Northland
+wind_speed_100m,2001,R02,5.2704525,365,Auckland
+wind_speed_100m,2001,R03,4.7689414,365,Waikato
+wind_speed_100m,2001,R04,4.3359985,365,Bay of Plenty--Central Plateau
+wind_speed_100m,2001,R05,5.2220693,365,Gisborne--Hawke's Bay
+wind_speed_100m,2001,R06,4.957442,365,Taranaki--Manawatu--Whanganui
+wind_speed_100m,2001,R07,5.9319267,365,Wellington--Wairarapa
+wind_speed_100m,2001,R08,4.805753,365,Nelson--Tasman--Marlborough
+wind_speed_100m,2001,R09,5.2756243,365,West Coast
+wind_speed_100m,2001,R10,5.1192923,365,Canterbury
+wind_speed_100m,2001,R11,5.3667297,365,Otago
+wind_speed_100m,2001,R12,5.4942884,365,Southland--Fiordland
+wind_speed_100m,2002,R01,5.380347,364,Northland
+wind_speed_100m,2002,R02,5.7291446,364,Auckland
+wind_speed_100m,2002,R03,5.282451,364,Waikato
+wind_speed_100m,2002,R04,4.8138695,364,Bay of Plenty--Central Plateau
+wind_speed_100m,2002,R05,5.9876723,364,Gisborne--Hawke's Bay
+wind_speed_100m,2002,R06,5.5202394,364,Taranaki--Manawatu--Whanganui
+wind_speed_100m,2002,R07,6.796529,364,Wellington--Wairarapa
+wind_speed_100m,2002,R08,5.479989,364,Nelson--Tasman--Marlborough
+wind_speed_100m,2002,R09,5.999597,364,West Coast
+wind_speed_100m,2002,R10,5.9134703,364,Canterbury
+wind_speed_100m,2002,R11,6.114941,364,Otago
+wind_speed_100m,2002,R12,6.1047335,364,Southland--Fiordland
+wind_speed_100m,2003,R01,5.075654,365,Northland
+wind_speed_100m,2003,R02,5.2899613,365,Auckland
+wind_speed_100m,2003,R03,4.873662,365,Waikato
+wind_speed_100m,2003,R04,4.479607,365,Bay of Plenty--Central Plateau
+wind_speed_100m,2003,R05,5.437149,365,Gisborne--Hawke's Bay
+wind_speed_100m,2003,R06,5.086445,365,Taranaki--Manawatu--Whanganui
+wind_speed_100m,2003,R07,6.2542915,365,Wellington--Wairarapa
+wind_speed_100m,2003,R08,5.1313825,365,Nelson--Tasman--Marlborough
+wind_speed_100m,2003,R09,5.7139173,365,West Coast
+wind_speed_100m,2003,R10,5.5877457,365,Canterbury
+wind_speed_100m,2003,R11,5.7704525,365,Otago
+wind_speed_100m,2003,R12,5.966784,365,Southland--Fiordland
+wind_speed_100m,2004,R01,5.2708125,366,Northland
+wind_speed_100m,2004,R02,5.576149,366,Auckland
+wind_speed_100m,2004,R03,5.139376,366,Waikato
+wind_speed_100m,2004,R04,4.6810884,366,Bay of Plenty--Central Plateau
+wind_speed_100m,2004,R05,5.835541,366,Gisborne--Hawke's Bay
+wind_speed_100m,2004,R06,5.4568033,366,Taranaki--Manawatu--Whanganui
+wind_speed_100m,2004,R07,6.6307735,366,Wellington--Wairarapa
+wind_speed_100m,2004,R08,5.4026113,366,Nelson--Tasman--Marlborough
+wind_speed_100m,2004,R09,5.937281,366,West Coast
+wind_speed_100m,2004,R10,5.8872895,366,Canterbury
+wind_speed_100m,2004,R11,6.049852,366,Otago
+wind_speed_100m,2004,R12,6.012433,366,Southland--Fiordland
+wind_speed_100m,2005,R01,4.906482,365,Northland
+wind_speed_100m,2005,R02,5.1146307,365,Auckland
+wind_speed_100m,2005,R03,4.6532893,365,Waikato
+wind_speed_100m,2005,R04,4.2546906,365,Bay of Plenty--Central Plateau
+wind_speed_100m,2005,R05,5.2228937,365,Gisborne--Hawke's Bay
+wind_speed_100m,2005,R06,4.854198,365,Taranaki--Manawatu--Whanganui
+wind_speed_100m,2005,R07,6.099209,365,Wellington--Wairarapa
+wind_speed_100m,2005,R08,4.816592,365,Nelson--Tasman--Marlborough
+wind_speed_100m,2005,R09,5.294833,365,West Coast
+wind_speed_100m,2005,R10,5.1800513,365,Canterbury
+wind_speed_100m,2005,R11,5.467043,365,Otago
+wind_speed_100m,2005,R12,5.6174617,365,Southland--Fiordland
+wind_speed_100m,2006,R01,5.003102,365,Northland
+wind_speed_100m,2006,R02,5.2996693,365,Auckland
+wind_speed_100m,2006,R03,4.947461,365,Waikato
+wind_speed_100m,2006,R04,4.64845,365,Bay of Plenty--Central Plateau
+wind_speed_100m,2006,R05,5.779685,365,Gisborne--Hawke's Bay
+wind_speed_100m,2006,R06,5.3618226,365,Taranaki--Manawatu--Whanganui
+wind_speed_100m,2006,R07,6.7729726,365,Wellington--Wairarapa
+wind_speed_100m,2006,R08,5.4137864,365,Nelson--Tasman--Marlborough
+wind_speed_100m,2006,R09,6.0015507,365,West Coast
+wind_speed_100m,2006,R10,5.945425,365,Canterbury
+wind_speed_100m,2006,R11,6.1585455,365,Otago
+wind_speed_100m,2006,R12,6.203271,365,Southland--Fiordland
+wind_speed_100m,2007,R01,5.1529994,365,Northland
+wind_speed_100m,2007,R02,5.391931,365,Auckland
+wind_speed_100m,2007,R03,4.8976336,365,Waikato
+wind_speed_100m,2007,R04,4.522262,365,Bay of Plenty--Central Plateau
+wind_speed_100m,2007,R05,5.541208,365,Gisborne--Hawke's Bay
+wind_speed_100m,2007,R06,5.1183844,365,Taranaki--Manawatu--Whanganui
+wind_speed_100m,2007,R07,6.335752,365,Wellington--Wairarapa
+wind_speed_100m,2007,R08,5.0692058,365,Nelson--Tasman--Marlborough
+wind_speed_100m,2007,R09,5.581599,365,West Coast
+wind_speed_100m,2007,R10,5.4977665,365,Canterbury
+wind_speed_100m,2007,R11,5.7790794,365,Otago
+wind_speed_100m,2007,R12,5.8603053,365,Southland--Fiordland
+wind_speed_100m,2008,R01,5.350489,360,Northland
+wind_speed_100m,2008,R02,5.548878,360,Auckland
+wind_speed_100m,2008,R03,5.0418916,360,Waikato
+wind_speed_100m,2008,R04,4.5945535,360,Bay of Plenty--Central Plateau
+wind_speed_100m,2008,R05,5.509189,360,Gisborne--Hawke's Bay
+wind_speed_100m,2008,R06,5.203862,360,Taranaki--Manawatu--Whanganui
+wind_speed_100m,2008,R07,6.1313715,360,Wellington--Wairarapa
+wind_speed_100m,2008,R08,5.0439987,360,Nelson--Tasman--Marlborough
+wind_speed_100m,2008,R09,5.5704784,360,West Coast
+wind_speed_100m,2008,R10,5.585536,360,Canterbury
+wind_speed_100m,2008,R11,5.7101026,360,Otago
+wind_speed_100m,2008,R12,5.827044,360,Southland--Fiordland
+wind_speed_100m,2009,R01,5.2530503,361,Northland
+wind_speed_100m,2009,R02,5.4651456,361,Auckland
+wind_speed_100m,2009,R03,4.9459496,361,Waikato
+wind_speed_100m,2009,R04,4.5792346,361,Bay of Plenty--Central Plateau
+wind_speed_100m,2009,R05,5.5950418,361,Gisborne--Hawke's Bay
+wind_speed_100m,2009,R06,5.2086678,361,Taranaki--Manawatu--Whanganui
+wind_speed_100m,2009,R07,6.3941593,361,Wellington--Wairarapa
+wind_speed_100m,2009,R08,5.179758,361,Nelson--Tasman--Marlborough
+wind_speed_100m,2009,R09,5.8599977,361,West Coast
+wind_speed_100m,2009,R10,5.728765,361,Canterbury
+wind_speed_100m,2009,R11,6.0408072,361,Otago
+wind_speed_100m,2009,R12,6.0541377,361,Southland--Fiordland
+wind_speed_100m,2010,R01,5.0882974,365,Northland
+wind_speed_100m,2010,R02,5.2637925,365,Auckland
+wind_speed_100m,2010,R03,4.8306947,365,Waikato
+wind_speed_100m,2010,R04,4.4178643,365,Bay of Plenty--Central Plateau
+wind_speed_100m,2010,R05,5.4032645,365,Gisborne--Hawke's Bay
+wind_speed_100m,2010,R06,5.1081395,365,Taranaki--Manawatu--Whanganui
+wind_speed_100m,2010,R07,6.2579684,365,Wellington--Wairarapa
+wind_speed_100m,2010,R08,5.1454043,365,Nelson--Tasman--Marlborough
+wind_speed_100m,2010,R09,5.8074894,365,West Coast
+wind_speed_100m,2010,R10,5.6746755,365,Canterbury
+wind_speed_100m,2010,R11,5.8741484,365,Otago
+wind_speed_100m,2010,R12,5.9239573,365,Southland--Fiordland
+wind_speed_100m,2011,R01,5.231792,362,Northland
+wind_speed_100m,2011,R02,5.4586086,362,Auckland
+wind_speed_100m,2011,R03,4.977981,362,Waikato
+wind_speed_100m,2011,R04,4.5553827,362,Bay of Plenty--Central Plateau
+wind_speed_100m,2011,R05,5.453963,362,Gisborne--Hawke's Bay
+wind_speed_100m,2011,R06,5.191617,362,Taranaki--Manawatu--Whanganui
+wind_speed_100m,2011,R07,6.1761374,362,Wellington--Wairarapa
+wind_speed_100m,2011,R08,5.227748,362,Nelson--Tasman--Marlborough
+wind_speed_100m,2011,R09,5.819412,362,West Coast
+wind_speed_100m,2011,R10,5.6289706,362,Canterbury
+wind_speed_100m,2011,R11,5.909906,362,Otago
+wind_speed_100m,2011,R12,5.94295,362,Southland--Fiordland
+wind_speed_100m,2012,R01,5.30646,365,Northland
+wind_speed_100m,2012,R02,5.5006,365,Auckland
+wind_speed_100m,2012,R03,4.9569125,365,Waikato
+wind_speed_100m,2012,R04,4.550842,365,Bay of Plenty--Central Plateau
+wind_speed_100m,2012,R05,5.4892926,365,Gisborne--Hawke's Bay
+wind_speed_100m,2012,R06,5.148215,365,Taranaki--Manawatu--Whanganui
+wind_speed_100m,2012,R07,6.205876,365,Wellington--Wairarapa
+wind_speed_100m,2012,R08,5.1177697,365,Nelson--Tasman--Marlborough
+wind_speed_100m,2012,R09,5.559971,365,West Coast
+wind_speed_100m,2012,R10,5.4725075,365,Canterbury
+wind_speed_100m,2012,R11,5.731867,365,Otago
+wind_speed_100m,2012,R12,5.867033,365,Southland--Fiordland
+wind_speed_100m,2013,R01,4.945507,362,Northland
+wind_speed_100m,2013,R02,5.064079,362,Auckland
+wind_speed_100m,2013,R03,4.6657076,362,Waikato
+wind_speed_100m,2013,R04,4.3298335,362,Bay of Plenty--Central Plateau
+wind_speed_100m,2013,R05,5.2199416,362,Gisborne--Hawke's Bay
+wind_speed_100m,2013,R06,4.9708066,362,Taranaki--Manawatu--Whanganui
+wind_speed_100m,2013,R07,6.1719418,362,Wellington--Wairarapa
+wind_speed_100m,2013,R08,5.0870676,362,Nelson--Tasman--Marlborough
+wind_speed_100m,2013,R09,5.767558,362,West Coast
+wind_speed_100m,2013,R10,5.5954905,362,Canterbury
+wind_speed_100m,2013,R11,5.8289027,362,Otago
+wind_speed_100m,2013,R12,5.9380064,362,Southland--Fiordland
+wind_speed_100m,2014,R01,5.297406,363,Northland
+wind_speed_100m,2014,R02,5.539887,363,Auckland
+wind_speed_100m,2014,R03,5.0661626,363,Waikato
+wind_speed_100m,2014,R04,4.6263227,363,Bay of Plenty--Central Plateau
+wind_speed_100m,2014,R05,5.7476177,363,Gisborne--Hawke's Bay
+wind_speed_100m,2014,R06,5.2727127,363,Taranaki--Manawatu--Whanganui
+wind_speed_100m,2014,R07,6.5968843,363,Wellington--Wairarapa
+wind_speed_100m,2014,R08,5.2928567,363,Nelson--Tasman--Marlborough
+wind_speed_100m,2014,R09,5.856162,363,West Coast
+wind_speed_100m,2014,R10,5.851645,363,Canterbury
+wind_speed_100m,2014,R11,6.0278134,363,Otago
+wind_speed_100m,2014,R12,5.986777,363,Southland--Fiordland
+wind_speed_100m,2015,R01,4.876453,365,Northland
+wind_speed_100m,2015,R02,5.1911626,365,Auckland
+wind_speed_100m,2015,R03,4.8079505,365,Waikato
+wind_speed_100m,2015,R04,4.369149,365,Bay of Plenty--Central Plateau
+wind_speed_100m,2015,R05,5.516671,365,Gisborne--Hawke's Bay
+wind_speed_100m,2015,R06,5.1257095,365,Taranaki--Manawatu--Whanganui
+wind_speed_100m,2015,R07,6.4763546,365,Wellington--Wairarapa
+wind_speed_100m,2015,R08,5.210056,365,Nelson--Tasman--Marlborough
+wind_speed_100m,2015,R09,5.874671,365,West Coast
+wind_speed_100m,2015,R10,5.9679365,365,Canterbury
+wind_speed_100m,2015,R11,6.285726,365,Otago
+wind_speed_100m,2015,R12,6.4108973,365,Southland--Fiordland
+wind_speed_100m,2016,R01,5.2040677,366,Northland
+wind_speed_100m,2016,R02,5.475277,366,Auckland
+wind_speed_100m,2016,R03,5.0191817,366,Waikato
+wind_speed_100m,2016,R04,4.5291343,366,Bay of Plenty--Central Plateau
+wind_speed_100m,2016,R05,5.5578103,366,Gisborne--Hawke's Bay
+wind_speed_100m,2016,R06,5.2452006,366,Taranaki--Manawatu--Whanganui
+wind_speed_100m,2016,R07,6.473004,366,Wellington--Wairarapa
+wind_speed_100m,2016,R08,5.1460032,366,Nelson--Tasman--Marlborough
+wind_speed_100m,2016,R09,5.7775474,366,West Coast
+wind_speed_100m,2016,R10,5.6862445,366,Canterbury
+wind_speed_100m,2016,R11,5.9424963,366,Otago
+wind_speed_100m,2016,R12,6.05668,366,Southland--Fiordland
+wind_speed_100m,2017,R01,4.964613,365,Northland
+wind_speed_100m,2017,R02,5.1270432,365,Auckland
+wind_speed_100m,2017,R03,4.672322,365,Waikato
+wind_speed_100m,2017,R04,4.2950006,365,Bay of Plenty--Central Plateau
+wind_speed_100m,2017,R05,5.2576246,365,Gisborne--Hawke's Bay
+wind_speed_100m,2017,R06,4.9495344,365,Taranaki--Manawatu--Whanganui
+wind_speed_100m,2017,R07,6.1030793,365,Wellington--Wairarapa
+wind_speed_100m,2017,R08,4.945886,365,Nelson--Tasman--Marlborough
+wind_speed_100m,2017,R09,5.493778,365,West Coast
+wind_speed_100m,2017,R10,5.4334106,365,Canterbury
+wind_speed_100m,2017,R11,5.5788355,365,Otago
+wind_speed_100m,2017,R12,5.6657662,365,Southland--Fiordland
+wind_speed_100m,2018,R01,4.906428,365,Northland
+wind_speed_100m,2018,R02,5.1280704,365,Auckland
+wind_speed_100m,2018,R03,4.615492,365,Waikato
+wind_speed_100m,2018,R04,4.242408,365,Bay of Plenty--Central Plateau
+wind_speed_100m,2018,R05,5.2729845,365,Gisborne--Hawke's Bay
+wind_speed_100m,2018,R06,4.871492,365,Taranaki--Manawatu--Whanganui
+wind_speed_100m,2018,R07,6.154963,365,Wellington--Wairarapa
+wind_speed_100m,2018,R08,4.9167576,365,Nelson--Tasman--Marlborough
+wind_speed_100m,2018,R09,5.483717,365,West Coast
+wind_speed_100m,2018,R10,5.333133,365,Canterbury
+wind_speed_100m,2018,R11,5.623604,365,Otago
+wind_speed_100m,2018,R12,5.7908864,365,Southland--Fiordland
+surface_downward_shortwave,1990,R01,175.78427,364,Northland
+surface_downward_shortwave,1990,R02,173.05573,364,Auckland
+surface_downward_shortwave,1990,R03,169.16003,364,Waikato
+surface_downward_shortwave,1990,R04,173.23363,364,Bay of Plenty--Central Plateau
+surface_downward_shortwave,1990,R05,176.66573,364,Gisborne--Hawke's Bay
+surface_downward_shortwave,1990,R06,165.65726,364,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,1990,R07,167.99832,364,Wellington--Wairarapa
+surface_downward_shortwave,1990,R08,171.42244,364,Nelson--Tasman--Marlborough
+surface_downward_shortwave,1990,R09,156.4525,364,West Coast
+surface_downward_shortwave,1990,R10,164.82281,364,Canterbury
+surface_downward_shortwave,1990,R11,158.00128,364,Otago
+surface_downward_shortwave,1990,R12,139.0528,364,Southland--Fiordland
+surface_downward_shortwave,1991,R01,182.48822,365,Northland
+surface_downward_shortwave,1991,R02,178.66397,365,Auckland
+surface_downward_shortwave,1991,R03,171.12326,365,Waikato
+surface_downward_shortwave,1991,R04,171.636,365,Bay of Plenty--Central Plateau
+surface_downward_shortwave,1991,R05,172.95064,365,Gisborne--Hawke's Bay
+surface_downward_shortwave,1991,R06,160.5329,365,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,1991,R07,162.95967,365,Wellington--Wairarapa
+surface_downward_shortwave,1991,R08,168.25581,365,Nelson--Tasman--Marlborough
+surface_downward_shortwave,1991,R09,153.69261,365,West Coast
+surface_downward_shortwave,1991,R10,159.60939,365,Canterbury
+surface_downward_shortwave,1991,R11,154.05646,365,Otago
+surface_downward_shortwave,1991,R12,137.40318,365,Southland--Fiordland
+surface_downward_shortwave,1992,R01,171.44626,366,Northland
+surface_downward_shortwave,1992,R02,171.86758,366,Auckland
+surface_downward_shortwave,1992,R03,164.45851,366,Waikato
+surface_downward_shortwave,1992,R04,164.80408,366,Bay of Plenty--Central Plateau
+surface_downward_shortwave,1992,R05,163.43602,366,Gisborne--Hawke's Bay
+surface_downward_shortwave,1992,R06,155.81374,366,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,1992,R07,153.2524,366,Wellington--Wairarapa
+surface_downward_shortwave,1992,R08,166.29405,366,Nelson--Tasman--Marlborough
+surface_downward_shortwave,1992,R09,163.10602,366,West Coast
+surface_downward_shortwave,1992,R10,160.03416,366,Canterbury
+surface_downward_shortwave,1992,R11,163.9006,366,Otago
+surface_downward_shortwave,1992,R12,150.60963,366,Southland--Fiordland
+surface_downward_shortwave,1993,R01,175.49727,365,Northland
+surface_downward_shortwave,1993,R02,175.18164,365,Auckland
+surface_downward_shortwave,1993,R03,173.31068,365,Waikato
+surface_downward_shortwave,1993,R04,175.52907,365,Bay of Plenty--Central Plateau
+surface_downward_shortwave,1993,R05,169.94638,365,Gisborne--Hawke's Bay
+surface_downward_shortwave,1993,R06,167.48328,365,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,1993,R07,162.00357,365,Wellington--Wairarapa
+surface_downward_shortwave,1993,R08,171.7329,365,Nelson--Tasman--Marlborough
+surface_downward_shortwave,1993,R09,158.89513,365,West Coast
+surface_downward_shortwave,1993,R10,160.96898,365,Canterbury
+surface_downward_shortwave,1993,R11,159.01694,365,Otago
+surface_downward_shortwave,1993,R12,139.81465,365,Southland--Fiordland
+surface_downward_shortwave,1994,R01,181.4619,364,Northland
+surface_downward_shortwave,1994,R02,179.36763,364,Auckland
+surface_downward_shortwave,1994,R03,175.31999,364,Waikato
+surface_downward_shortwave,1994,R04,174.20813,364,Bay of Plenty--Central Plateau
+surface_downward_shortwave,1994,R05,176.93143,364,Gisborne--Hawke's Bay
+surface_downward_shortwave,1994,R06,168.11983,364,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,1994,R07,170.35582,364,Wellington--Wairarapa
+surface_downward_shortwave,1994,R08,175.22112,364,Nelson--Tasman--Marlborough
+surface_downward_shortwave,1994,R09,163.25584,364,West Coast
+surface_downward_shortwave,1994,R10,170.3238,364,Canterbury
+surface_downward_shortwave,1994,R11,162.25359,364,Otago
+surface_downward_shortwave,1994,R12,142.47032,364,Southland--Fiordland
+surface_downward_shortwave,1995,R01,167.23035,363,Northland
+surface_downward_shortwave,1995,R02,166.94342,363,Auckland
+surface_downward_shortwave,1995,R03,165.33258,363,Waikato
+surface_downward_shortwave,1995,R04,166.881,363,Bay of Plenty--Central Plateau
+surface_downward_shortwave,1995,R05,170.19542,363,Gisborne--Hawke's Bay
+surface_downward_shortwave,1995,R06,162.95088,363,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,1995,R07,163.07248,363,Wellington--Wairarapa
+surface_downward_shortwave,1995,R08,169.01398,363,Nelson--Tasman--Marlborough
+surface_downward_shortwave,1995,R09,158.729,363,West Coast
+surface_downward_shortwave,1995,R10,161.53638,363,Canterbury
+surface_downward_shortwave,1995,R11,157.02843,363,Otago
+surface_downward_shortwave,1995,R12,139.91656,363,Southland--Fiordland
+surface_downward_shortwave,1996,R01,168.28813,366,Northland
+surface_downward_shortwave,1996,R02,170.77898,366,Auckland
+surface_downward_shortwave,1996,R03,167.51685,366,Waikato
+surface_downward_shortwave,1996,R04,168.53261,366,Bay of Plenty--Central Plateau
+surface_downward_shortwave,1996,R05,165.29749,366,Gisborne--Hawke's Bay
+surface_downward_shortwave,1996,R06,160.39096,366,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,1996,R07,161.59914,366,Wellington--Wairarapa
+surface_downward_shortwave,1996,R08,170.61884,366,Nelson--Tasman--Marlborough
+surface_downward_shortwave,1996,R09,160.67743,366,West Coast
+surface_downward_shortwave,1996,R10,164.2879,366,Canterbury
+surface_downward_shortwave,1996,R11,156.33786,366,Otago
+surface_downward_shortwave,1996,R12,139.60257,366,Southland--Fiordland
+surface_downward_shortwave,1997,R01,173.53734,365,Northland
+surface_downward_shortwave,1997,R02,173.00925,365,Auckland
+surface_downward_shortwave,1997,R03,170.3223,365,Waikato
+surface_downward_shortwave,1997,R04,174.56958,365,Bay of Plenty--Central Plateau
+surface_downward_shortwave,1997,R05,173.45183,365,Gisborne--Hawke's Bay
+surface_downward_shortwave,1997,R06,164.52,365,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,1997,R07,166.20093,365,Wellington--Wairarapa
+surface_downward_shortwave,1997,R08,179.2716,365,Nelson--Tasman--Marlborough
+surface_downward_shortwave,1997,R09,163.24016,365,West Coast
+surface_downward_shortwave,1997,R10,164.84439,365,Canterbury
+surface_downward_shortwave,1997,R11,157.86493,365,Otago
+surface_downward_shortwave,1997,R12,138.54057,365,Southland--Fiordland
+surface_downward_shortwave,1998,R01,172.00087,365,Northland
+surface_downward_shortwave,1998,R02,173.57442,365,Auckland
+surface_downward_shortwave,1998,R03,170.61818,365,Waikato
+surface_downward_shortwave,1998,R04,173.71336,365,Bay of Plenty--Central Plateau
+surface_downward_shortwave,1998,R05,177.16006,365,Gisborne--Hawke's Bay
+surface_downward_shortwave,1998,R06,164.6826,365,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,1998,R07,166.7297,365,Wellington--Wairarapa
+surface_downward_shortwave,1998,R08,172.1841,365,Nelson--Tasman--Marlborough
+surface_downward_shortwave,1998,R09,158.28123,365,West Coast
+surface_downward_shortwave,1998,R10,168.15274,365,Canterbury
+surface_downward_shortwave,1998,R11,159.0036,365,Otago
+surface_downward_shortwave,1998,R12,138.73492,365,Southland--Fiordland
+surface_downward_shortwave,1999,R01,169.58826,363,Northland
+surface_downward_shortwave,1999,R02,172.61748,363,Auckland
+surface_downward_shortwave,1999,R03,174.15135,363,Waikato
+surface_downward_shortwave,1999,R04,177.38773,363,Bay of Plenty--Central Plateau
+surface_downward_shortwave,1999,R05,173.36969,363,Gisborne--Hawke's Bay
+surface_downward_shortwave,1999,R06,171.79915,363,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,1999,R07,167.88535,363,Wellington--Wairarapa
+surface_downward_shortwave,1999,R08,175.52681,363,Nelson--Tasman--Marlborough
+surface_downward_shortwave,1999,R09,163.77586,363,West Coast
+surface_downward_shortwave,1999,R10,163.05142,363,Canterbury
+surface_downward_shortwave,1999,R11,165.08249,363,Otago
+surface_downward_shortwave,1999,R12,149.73921,363,Southland--Fiordland
+surface_downward_shortwave,2000,R01,179.49948,366,Northland
+surface_downward_shortwave,2000,R02,179.15727,366,Auckland
+surface_downward_shortwave,2000,R03,175.48337,366,Waikato
+surface_downward_shortwave,2000,R04,175.51045,366,Bay of Plenty--Central Plateau
+surface_downward_shortwave,2000,R05,172.63956,366,Gisborne--Hawke's Bay
+surface_downward_shortwave,2000,R06,172.70505,366,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,2000,R07,167.92279,366,Wellington--Wairarapa
+surface_downward_shortwave,2000,R08,178.8729,366,Nelson--Tasman--Marlborough
+surface_downward_shortwave,2000,R09,167.97672,366,West Coast
+surface_downward_shortwave,2000,R10,169.94392,366,Canterbury
+surface_downward_shortwave,2000,R11,166.1078,366,Otago
+surface_downward_shortwave,2000,R12,149.3125,366,Southland--Fiordland
+surface_downward_shortwave,2001,R01,164.92848,365,Northland
+surface_downward_shortwave,2001,R02,165.37396,365,Auckland
+surface_downward_shortwave,2001,R03,164.07484,365,Waikato
+surface_downward_shortwave,2001,R04,164.49504,365,Bay of Plenty--Central Plateau
+surface_downward_shortwave,2001,R05,165.03345,365,Gisborne--Hawke's Bay
+surface_downward_shortwave,2001,R06,165.3145,365,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,2001,R07,163.3967,365,Wellington--Wairarapa
+surface_downward_shortwave,2001,R08,171.77316,365,Nelson--Tasman--Marlborough
+surface_downward_shortwave,2001,R09,161.63602,365,West Coast
+surface_downward_shortwave,2001,R10,162.38791,365,Canterbury
+surface_downward_shortwave,2001,R11,161.0866,365,Otago
+surface_downward_shortwave,2001,R12,144.05165,365,Southland--Fiordland
+surface_downward_shortwave,2002,R01,178.72098,364,Northland
+surface_downward_shortwave,2002,R02,180.95715,364,Auckland
+surface_downward_shortwave,2002,R03,176.51065,364,Waikato
+surface_downward_shortwave,2002,R04,178.95584,364,Bay of Plenty--Central Plateau
+surface_downward_shortwave,2002,R05,178.23897,364,Gisborne--Hawke's Bay
+surface_downward_shortwave,2002,R06,165.81754,364,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,2002,R07,164.59048,364,Wellington--Wairarapa
+surface_downward_shortwave,2002,R08,174.84969,364,Nelson--Tasman--Marlborough
+surface_downward_shortwave,2002,R09,162.21829,364,West Coast
+surface_downward_shortwave,2002,R10,165.89787,364,Canterbury
+surface_downward_shortwave,2002,R11,161.24844,364,Otago
+surface_downward_shortwave,2002,R12,142.20111,364,Southland--Fiordland
+surface_downward_shortwave,2003,R01,165.89723,365,Northland
+surface_downward_shortwave,2003,R02,168.3351,365,Auckland
+surface_downward_shortwave,2003,R03,169.57108,365,Waikato
+surface_downward_shortwave,2003,R04,171.13844,365,Bay of Plenty--Central Plateau
+surface_downward_shortwave,2003,R05,171.60475,365,Gisborne--Hawke's Bay
+surface_downward_shortwave,2003,R06,170.22058,365,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,2003,R07,168.56503,365,Wellington--Wairarapa
+surface_downward_shortwave,2003,R08,182.5619,365,Nelson--Tasman--Marlborough
+surface_downward_shortwave,2003,R09,173.4723,365,West Coast
+surface_downward_shortwave,2003,R10,175.81671,365,Canterbury
+surface_downward_shortwave,2003,R11,170.40244,365,Otago
+surface_downward_shortwave,2003,R12,149.4476,365,Southland--Fiordland
+surface_downward_shortwave,2004,R01,172.63554,366,Northland
+surface_downward_shortwave,2004,R02,172.57393,366,Auckland
+surface_downward_shortwave,2004,R03,167.0872,366,Waikato
+surface_downward_shortwave,2004,R04,168.40826,366,Bay of Plenty--Central Plateau
+surface_downward_shortwave,2004,R05,172.31564,366,Gisborne--Hawke's Bay
+surface_downward_shortwave,2004,R06,158.46106,366,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,2004,R07,159.1313,366,Wellington--Wairarapa
+surface_downward_shortwave,2004,R08,168.55959,366,Nelson--Tasman--Marlborough
+surface_downward_shortwave,2004,R09,157.9129,366,West Coast
+surface_downward_shortwave,2004,R10,160.124,366,Canterbury
+surface_downward_shortwave,2004,R11,156.05673,366,Otago
+surface_downward_shortwave,2004,R12,134.66234,366,Southland--Fiordland
+surface_downward_shortwave,2005,R01,178.04442,365,Northland
+surface_downward_shortwave,2005,R02,177.82298,365,Auckland
+surface_downward_shortwave,2005,R03,173.82724,365,Waikato
+surface_downward_shortwave,2005,R04,174.53464,365,Bay of Plenty--Central Plateau
+surface_downward_shortwave,2005,R05,172.27602,365,Gisborne--Hawke's Bay
+surface_downward_shortwave,2005,R06,170.1244,365,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,2005,R07,169.19551,365,Wellington--Wairarapa
+surface_downward_shortwave,2005,R08,178.41096,365,Nelson--Tasman--Marlborough
+surface_downward_shortwave,2005,R09,165.95294,365,West Coast
+surface_downward_shortwave,2005,R10,165.51,365,Canterbury
+surface_downward_shortwave,2005,R11,161.14545,365,Otago
+surface_downward_shortwave,2005,R12,144.58714,365,Southland--Fiordland
+surface_downward_shortwave,2006,R01,180.08136,365,Northland
+surface_downward_shortwave,2006,R02,176.7727,365,Auckland
+surface_downward_shortwave,2006,R03,171.74568,365,Waikato
+surface_downward_shortwave,2006,R04,174.42978,365,Bay of Plenty--Central Plateau
+surface_downward_shortwave,2006,R05,174.34506,365,Gisborne--Hawke's Bay
+surface_downward_shortwave,2006,R06,162.84628,365,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,2006,R07,162.88826,365,Wellington--Wairarapa
+surface_downward_shortwave,2006,R08,175.0829,365,Nelson--Tasman--Marlborough
+surface_downward_shortwave,2006,R09,162.08011,365,West Coast
+surface_downward_shortwave,2006,R10,167.52556,365,Canterbury
+surface_downward_shortwave,2006,R11,163.20497,365,Otago
+surface_downward_shortwave,2006,R12,141.74478,365,Southland--Fiordland
+surface_downward_shortwave,2007,R01,173.00616,365,Northland
+surface_downward_shortwave,2007,R02,170.68358,365,Auckland
+surface_downward_shortwave,2007,R03,168.33977,365,Waikato
+surface_downward_shortwave,2007,R04,173.16687,365,Bay of Plenty--Central Plateau
+surface_downward_shortwave,2007,R05,174.93578,365,Gisborne--Hawke's Bay
+surface_downward_shortwave,2007,R06,168.564,365,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,2007,R07,170.79533,365,Wellington--Wairarapa
+surface_downward_shortwave,2007,R08,178.68028,365,Nelson--Tasman--Marlborough
+surface_downward_shortwave,2007,R09,170.30225,365,West Coast
+surface_downward_shortwave,2007,R10,173.82014,365,Canterbury
+surface_downward_shortwave,2007,R11,168.02165,365,Otago
+surface_downward_shortwave,2007,R12,146.66066,365,Southland--Fiordland
+surface_downward_shortwave,2008,R01,174.32217,360,Northland
+surface_downward_shortwave,2008,R02,176.815,360,Auckland
+surface_downward_shortwave,2008,R03,175.49736,360,Waikato
+surface_downward_shortwave,2008,R04,178.2246,360,Bay of Plenty--Central Plateau
+surface_downward_shortwave,2008,R05,178.37605,360,Gisborne--Hawke's Bay
+surface_downward_shortwave,2008,R06,173.51923,360,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,2008,R07,171.87231,360,Wellington--Wairarapa
+surface_downward_shortwave,2008,R08,177.3658,360,Nelson--Tasman--Marlborough
+surface_downward_shortwave,2008,R09,167.72725,360,West Coast
+surface_downward_shortwave,2008,R10,170.10767,360,Canterbury
+surface_downward_shortwave,2008,R11,165.30751,360,Otago
+surface_downward_shortwave,2008,R12,147.3316,360,Southland--Fiordland
+surface_downward_shortwave,2009,R01,182.58434,361,Northland
+surface_downward_shortwave,2009,R02,178.13887,361,Auckland
+surface_downward_shortwave,2009,R03,174.10378,361,Waikato
+surface_downward_shortwave,2009,R04,178.10103,361,Bay of Plenty--Central Plateau
+surface_downward_shortwave,2009,R05,176.89946,361,Gisborne--Hawke's Bay
+surface_downward_shortwave,2009,R06,168.43208,361,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,2009,R07,165.43625,361,Wellington--Wairarapa
+surface_downward_shortwave,2009,R08,178.09041,361,Nelson--Tasman--Marlborough
+surface_downward_shortwave,2009,R09,163.78177,361,West Coast
+surface_downward_shortwave,2009,R10,165.85295,361,Canterbury
+surface_downward_shortwave,2009,R11,159.59627,361,Otago
+surface_downward_shortwave,2009,R12,139.42342,361,Southland--Fiordland
+surface_downward_shortwave,2010,R01,177.74112,365,Northland
+surface_downward_shortwave,2010,R02,176.01118,365,Auckland
+surface_downward_shortwave,2010,R03,172.89996,365,Waikato
+surface_downward_shortwave,2010,R04,172.30249,365,Bay of Plenty--Central Plateau
+surface_downward_shortwave,2010,R05,169.46469,365,Gisborne--Hawke's Bay
+surface_downward_shortwave,2010,R06,170.48267,365,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,2010,R07,167.18266,365,Wellington--Wairarapa
+surface_downward_shortwave,2010,R08,177.82639,365,Nelson--Tasman--Marlborough
+surface_downward_shortwave,2010,R09,165.53255,365,West Coast
+surface_downward_shortwave,2010,R10,170.93562,365,Canterbury
+surface_downward_shortwave,2010,R11,162.86806,365,Otago
+surface_downward_shortwave,2010,R12,144.29446,365,Southland--Fiordland
+surface_downward_shortwave,2011,R01,172.65692,362,Northland
+surface_downward_shortwave,2011,R02,170.98608,362,Auckland
+surface_downward_shortwave,2011,R03,168.99307,362,Waikato
+surface_downward_shortwave,2011,R04,169.68787,362,Bay of Plenty--Central Plateau
+surface_downward_shortwave,2011,R05,169.12076,362,Gisborne--Hawke's Bay
+surface_downward_shortwave,2011,R06,166.42303,362,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,2011,R07,163.88736,362,Wellington--Wairarapa
+surface_downward_shortwave,2011,R08,173.39233,362,Nelson--Tasman--Marlborough
+surface_downward_shortwave,2011,R09,164.22762,362,West Coast
+surface_downward_shortwave,2011,R10,166.09096,362,Canterbury
+surface_downward_shortwave,2011,R11,163.84856,362,Otago
+surface_downward_shortwave,2011,R12,145.98117,362,Southland--Fiordland
+surface_downward_shortwave,2012,R01,165.93756,365,Northland
+surface_downward_shortwave,2012,R02,168.0779,365,Auckland
+surface_downward_shortwave,2012,R03,167.58563,365,Waikato
+surface_downward_shortwave,2012,R04,171.11497,365,Bay of Plenty--Central Plateau
+surface_downward_shortwave,2012,R05,170.7611,365,Gisborne--Hawke's Bay
+surface_downward_shortwave,2012,R06,167.75938,365,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,2012,R07,167.18561,365,Wellington--Wairarapa
+surface_downward_shortwave,2012,R08,178.30899,365,Nelson--Tasman--Marlborough
+surface_downward_shortwave,2012,R09,166.30565,365,West Coast
+surface_downward_shortwave,2012,R10,168.1802,365,Canterbury
+surface_downward_shortwave,2012,R11,161.72426,365,Otago
+surface_downward_shortwave,2012,R12,143.91922,365,Southland--Fiordland
+surface_downward_shortwave,2013,R01,185.14348,362,Northland
+surface_downward_shortwave,2013,R02,183.76141,362,Auckland
+surface_downward_shortwave,2013,R03,182.22923,362,Waikato
+surface_downward_shortwave,2013,R04,184.62488,362,Bay of Plenty--Central Plateau
+surface_downward_shortwave,2013,R05,180.4222,362,Gisborne--Hawke's Bay
+surface_downward_shortwave,2013,R06,177.07158,362,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,2013,R07,174.93506,362,Wellington--Wairarapa
+surface_downward_shortwave,2013,R08,175.69293,362,Nelson--Tasman--Marlborough
+surface_downward_shortwave,2013,R09,163.83817,362,West Coast
+surface_downward_shortwave,2013,R10,169.13136,362,Canterbury
+surface_downward_shortwave,2013,R11,163.01907,362,Otago
+surface_downward_shortwave,2013,R12,145.19151,362,Southland--Fiordland
+surface_downward_shortwave,2014,R01,174.69145,363,Northland
+surface_downward_shortwave,2014,R02,176.36394,363,Auckland
+surface_downward_shortwave,2014,R03,176.24754,363,Waikato
+surface_downward_shortwave,2014,R04,179.15022,363,Bay of Plenty--Central Plateau
+surface_downward_shortwave,2014,R05,177.6274,363,Gisborne--Hawke's Bay
+surface_downward_shortwave,2014,R06,171.98102,363,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,2014,R07,170.68411,363,Wellington--Wairarapa
+surface_downward_shortwave,2014,R08,179.005,363,Nelson--Tasman--Marlborough
+surface_downward_shortwave,2014,R09,163.92043,363,West Coast
+surface_downward_shortwave,2014,R10,170.85431,363,Canterbury
+surface_downward_shortwave,2014,R11,161.76953,363,Otago
+surface_downward_shortwave,2014,R12,141.6962,363,Southland--Fiordland
+surface_downward_shortwave,2015,R01,181.89392,365,Northland
+surface_downward_shortwave,2015,R02,180.56982,365,Auckland
+surface_downward_shortwave,2015,R03,178.51724,365,Waikato
+surface_downward_shortwave,2015,R04,183.6281,365,Bay of Plenty--Central Plateau
+surface_downward_shortwave,2015,R05,182.17444,365,Gisborne--Hawke's Bay
+surface_downward_shortwave,2015,R06,174.54752,365,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,2015,R07,176.44623,365,Wellington--Wairarapa
+surface_downward_shortwave,2015,R08,185.09613,365,Nelson--Tasman--Marlborough
+surface_downward_shortwave,2015,R09,171.81113,365,West Coast
+surface_downward_shortwave,2015,R10,176.7397,365,Canterbury
+surface_downward_shortwave,2015,R11,172.01068,365,Otago
+surface_downward_shortwave,2015,R12,150.59438,365,Southland--Fiordland
+surface_downward_shortwave,2016,R01,179.03143,366,Northland
+surface_downward_shortwave,2016,R02,171.92375,366,Auckland
+surface_downward_shortwave,2016,R03,166.11458,366,Waikato
+surface_downward_shortwave,2016,R04,166.74313,366,Bay of Plenty--Central Plateau
+surface_downward_shortwave,2016,R05,169.93831,366,Gisborne--Hawke's Bay
+surface_downward_shortwave,2016,R06,167.03485,366,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,2016,R07,167.23288,366,Wellington--Wairarapa
+surface_downward_shortwave,2016,R08,174.86621,366,Nelson--Tasman--Marlborough
+surface_downward_shortwave,2016,R09,159.9658,366,West Coast
+surface_downward_shortwave,2016,R10,163.20891,366,Canterbury
+surface_downward_shortwave,2016,R11,158.69064,366,Otago
+surface_downward_shortwave,2016,R12,140.6452,366,Southland--Fiordland
+surface_downward_shortwave,2017,R01,173.66313,365,Northland
+surface_downward_shortwave,2017,R02,172.08484,365,Auckland
+surface_downward_shortwave,2017,R03,167.30392,365,Waikato
+surface_downward_shortwave,2017,R04,167.64702,365,Bay of Plenty--Central Plateau
+surface_downward_shortwave,2017,R05,169.12718,365,Gisborne--Hawke's Bay
+surface_downward_shortwave,2017,R06,164.01442,365,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,2017,R07,162.89903,365,Wellington--Wairarapa
+surface_downward_shortwave,2017,R08,174.75517,365,Nelson--Tasman--Marlborough
+surface_downward_shortwave,2017,R09,164.46759,365,West Coast
+surface_downward_shortwave,2017,R10,168.45699,365,Canterbury
+surface_downward_shortwave,2017,R11,163.64136,365,Otago
+surface_downward_shortwave,2017,R12,148.54112,365,Southland--Fiordland
+surface_downward_shortwave,2018,R01,171.04738,365,Northland
+surface_downward_shortwave,2018,R02,169.81,365,Auckland
+surface_downward_shortwave,2018,R03,164.8777,365,Waikato
+surface_downward_shortwave,2018,R04,165.87257,365,Bay of Plenty--Central Plateau
+surface_downward_shortwave,2018,R05,167.79851,365,Gisborne--Hawke's Bay
+surface_downward_shortwave,2018,R06,163.5782,365,Taranaki--Manawatu--Whanganui
+surface_downward_shortwave,2018,R07,161.32535,365,Wellington--Wairarapa
+surface_downward_shortwave,2018,R08,170.24081,365,Nelson--Tasman--Marlborough
+surface_downward_shortwave,2018,R09,159.87871,365,West Coast
+surface_downward_shortwave,2018,R10,160.5838,365,Canterbury
+surface_downward_shortwave,2018,R11,156.6962,365,Otago
+surface_downward_shortwave,2018,R12,142.99959,365,Southland--Fiordland
+wind,1990,R01,111.0,364,Northland
+wind,1990,R02,88.0,364,Auckland
+wind,1990,R03,108.0,364,Waikato
+wind,1990,R04,148.0,364,Bay of Plenty--Central Plateau
+wind,1990,R05,72.0,364,Gisborne--Hawke's Bay
+wind,1990,R06,98.0,364,Taranaki--Manawatu--Whanganui
+wind,1990,R07,40.0,364,Wellington--Wairarapa
+wind,1990,R08,76.0,364,Nelson--Tasman--Marlborough
+wind,1990,R09,83.0,364,West Coast
+wind,1990,R10,68.0,364,Canterbury
+wind,1990,R11,67.0,364,Otago
+wind,1990,R12,65.0,364,Southland--Fiordland
+wind,1991,R01,74.0,365,Northland
+wind,1991,R02,74.0,365,Auckland
+wind,1991,R03,99.0,365,Waikato
+wind,1991,R04,133.0,365,Bay of Plenty--Central Plateau
+wind,1991,R05,71.0,365,Gisborne--Hawke's Bay
+wind,1991,R06,82.0,365,Taranaki--Manawatu--Whanganui
+wind,1991,R07,46.0,365,Wellington--Wairarapa
+wind,1991,R08,95.0,365,Nelson--Tasman--Marlborough
+wind,1991,R09,97.0,365,West Coast
+wind,1991,R10,72.0,365,Canterbury
+wind,1991,R11,86.0,365,Otago
+wind,1991,R12,85.0,365,Southland--Fiordland
+wind,1992,R01,81.0,366,Northland
+wind,1992,R02,66.0,366,Auckland
+wind,1992,R03,106.0,366,Waikato
+wind,1992,R04,133.0,366,Bay of Plenty--Central Plateau
+wind,1992,R05,59.0,366,Gisborne--Hawke's Bay
+wind,1992,R06,87.0,366,Taranaki--Manawatu--Whanganui
+wind,1992,R07,38.0,366,Wellington--Wairarapa
+wind,1992,R08,97.0,366,Nelson--Tasman--Marlborough
+wind,1992,R09,96.0,366,West Coast
+wind,1992,R10,82.0,366,Canterbury
+wind,1992,R11,80.0,366,Otago
+wind,1992,R12,77.0,366,Southland--Fiordland
+wind,1993,R01,108.0,365,Northland
+wind,1993,R02,84.0,365,Auckland
+wind,1993,R03,111.0,365,Waikato
+wind,1993,R04,143.0,365,Bay of Plenty--Central Plateau
+wind,1993,R05,80.0,365,Gisborne--Hawke's Bay
+wind,1993,R06,97.0,365,Taranaki--Manawatu--Whanganui
+wind,1993,R07,46.0,365,Wellington--Wairarapa
+wind,1993,R08,100.0,365,Nelson--Tasman--Marlborough
+wind,1993,R09,107.0,365,West Coast
+wind,1993,R10,72.0,365,Canterbury
+wind,1993,R11,73.0,365,Otago
+wind,1993,R12,56.0,365,Southland--Fiordland
+wind,1994,R01,72.0,364,Northland
+wind,1994,R02,73.0,364,Auckland
+wind,1994,R03,96.0,364,Waikato
+wind,1994,R04,128.0,364,Bay of Plenty--Central Plateau
+wind,1994,R05,68.0,364,Gisborne--Hawke's Bay
+wind,1994,R06,85.0,364,Taranaki--Manawatu--Whanganui
+wind,1994,R07,36.0,364,Wellington--Wairarapa
+wind,1994,R08,89.0,364,Nelson--Tasman--Marlborough
+wind,1994,R09,81.0,364,West Coast
+wind,1994,R10,69.0,364,Canterbury
+wind,1994,R11,69.0,364,Otago
+wind,1994,R12,60.0,364,Southland--Fiordland
+wind,1995,R01,91.0,363,Northland
+wind,1995,R02,77.0,363,Auckland
+wind,1995,R03,115.0,363,Waikato
+wind,1995,R04,151.0,363,Bay of Plenty--Central Plateau
+wind,1995,R05,67.0,363,Gisborne--Hawke's Bay
+wind,1995,R06,98.0,363,Taranaki--Manawatu--Whanganui
+wind,1995,R07,48.0,363,Wellington--Wairarapa
+wind,1995,R08,108.0,363,Nelson--Tasman--Marlborough
+wind,1995,R09,86.0,363,West Coast
+wind,1995,R10,73.0,363,Canterbury
+wind,1995,R11,73.0,363,Otago
+wind,1995,R12,69.0,363,Southland--Fiordland
+wind,1996,R01,76.0,366,Northland
+wind,1996,R02,71.0,366,Auckland
+wind,1996,R03,103.0,366,Waikato
+wind,1996,R04,145.0,366,Bay of Plenty--Central Plateau
+wind,1996,R05,69.0,366,Gisborne--Hawke's Bay
+wind,1996,R06,98.0,366,Taranaki--Manawatu--Whanganui
+wind,1996,R07,43.0,366,Wellington--Wairarapa
+wind,1996,R08,117.0,366,Nelson--Tasman--Marlborough
+wind,1996,R09,106.0,366,West Coast
+wind,1996,R10,88.0,366,Canterbury
+wind,1996,R11,96.0,366,Otago
+wind,1996,R12,83.0,366,Southland--Fiordland
+wind,1997,R01,109.0,365,Northland
+wind,1997,R02,91.0,365,Auckland
+wind,1997,R03,121.0,365,Waikato
+wind,1997,R04,146.0,365,Bay of Plenty--Central Plateau
+wind,1997,R05,75.0,365,Gisborne--Hawke's Bay
+wind,1997,R06,100.0,365,Taranaki--Manawatu--Whanganui
+wind,1997,R07,48.0,365,Wellington--Wairarapa
+wind,1997,R08,97.0,365,Nelson--Tasman--Marlborough
+wind,1997,R09,107.0,365,West Coast
+wind,1997,R10,83.0,365,Canterbury
+wind,1997,R11,77.0,365,Otago
+wind,1997,R12,76.0,365,Southland--Fiordland
+wind,1998,R01,112.0,365,Northland
+wind,1998,R02,92.0,365,Auckland
+wind,1998,R03,101.0,365,Waikato
+wind,1998,R04,135.0,365,Bay of Plenty--Central Plateau
+wind,1998,R05,65.0,365,Gisborne--Hawke's Bay
+wind,1998,R06,96.0,365,Taranaki--Manawatu--Whanganui
+wind,1998,R07,36.0,365,Wellington--Wairarapa
+wind,1998,R08,97.0,365,Nelson--Tasman--Marlborough
+wind,1998,R09,89.0,365,West Coast
+wind,1998,R10,71.0,365,Canterbury
+wind,1998,R11,71.0,365,Otago
+wind,1998,R12,74.0,365,Southland--Fiordland
+wind,1999,R01,116.0,365,Northland
+wind,1999,R02,91.0,365,Auckland
+wind,1999,R03,121.0,365,Waikato
+wind,1999,R04,169.0,365,Bay of Plenty--Central Plateau
+wind,1999,R05,80.0,365,Gisborne--Hawke's Bay
+wind,1999,R06,113.0,365,Taranaki--Manawatu--Whanganui
+wind,1999,R07,57.0,365,Wellington--Wairarapa
+wind,1999,R08,111.0,365,Nelson--Tasman--Marlborough
+wind,1999,R09,109.0,365,West Coast
+wind,1999,R10,81.0,365,Canterbury
+wind,1999,R11,79.0,365,Otago
+wind,1999,R12,74.0,365,Southland--Fiordland
+wind,2000,R01,91.0,366,Northland
+wind,2000,R02,88.0,366,Auckland
+wind,2000,R03,126.0,366,Waikato
+wind,2000,R04,151.0,366,Bay of Plenty--Central Plateau
+wind,2000,R05,73.0,366,Gisborne--Hawke's Bay
+wind,2000,R06,103.0,366,Taranaki--Manawatu--Whanganui
+wind,2000,R07,51.0,366,Wellington--Wairarapa
+wind,2000,R08,115.0,366,Nelson--Tasman--Marlborough
+wind,2000,R09,100.0,366,West Coast
+wind,2000,R10,88.0,366,Canterbury
+wind,2000,R11,78.0,366,Otago
+wind,2000,R12,75.0,366,Southland--Fiordland
+wind,2001,R01,98.0,365,Northland
+wind,2001,R02,95.0,365,Auckland
+wind,2001,R03,141.0,365,Waikato
+wind,2001,R04,175.0,365,Bay of Plenty--Central Plateau
+wind,2001,R05,82.0,365,Gisborne--Hawke's Bay
+wind,2001,R06,122.0,365,Taranaki--Manawatu--Whanganui
+wind,2001,R07,47.0,365,Wellington--Wairarapa
+wind,2001,R08,118.0,365,Nelson--Tasman--Marlborough
+wind,2001,R09,117.0,365,West Coast
+wind,2001,R10,95.0,365,Canterbury
+wind,2001,R11,90.0,365,Otago
+wind,2001,R12,81.0,365,Southland--Fiordland
+wind,2002,R01,83.0,364,Northland
+wind,2002,R02,70.0,364,Auckland
+wind,2002,R03,93.0,364,Waikato
+wind,2002,R04,127.0,364,Bay of Plenty--Central Plateau
+wind,2002,R05,55.0,364,Gisborne--Hawke's Bay
+wind,2002,R06,86.0,364,Taranaki--Manawatu--Whanganui
+wind,2002,R07,37.0,364,Wellington--Wairarapa
+wind,2002,R08,90.0,364,Nelson--Tasman--Marlborough
+wind,2002,R09,87.0,364,West Coast
+wind,2002,R10,64.0,364,Canterbury
+wind,2002,R11,69.0,364,Otago
+wind,2002,R12,68.0,364,Southland--Fiordland
+wind,2003,R01,112.0,365,Northland
+wind,2003,R02,88.0,365,Auckland
+wind,2003,R03,134.0,365,Waikato
+wind,2003,R04,152.0,365,Bay of Plenty--Central Plateau
+wind,2003,R05,84.0,365,Gisborne--Hawke's Bay
+wind,2003,R06,117.0,365,Taranaki--Manawatu--Whanganui
+wind,2003,R07,51.0,365,Wellington--Wairarapa
+wind,2003,R08,106.0,365,Nelson--Tasman--Marlborough
+wind,2003,R09,110.0,365,West Coast
+wind,2003,R10,73.0,365,Canterbury
+wind,2003,R11,79.0,365,Otago
+wind,2003,R12,70.0,365,Southland--Fiordland
+wind,2004,R01,111.0,366,Northland
+wind,2004,R02,93.0,366,Auckland
+wind,2004,R03,113.0,366,Waikato
+wind,2004,R04,136.0,366,Bay of Plenty--Central Plateau
+wind,2004,R05,70.0,366,Gisborne--Hawke's Bay
+wind,2004,R06,94.0,366,Taranaki--Manawatu--Whanganui
+wind,2004,R07,46.0,366,Wellington--Wairarapa
+wind,2004,R08,84.0,366,Nelson--Tasman--Marlborough
+wind,2004,R09,88.0,366,West Coast
+wind,2004,R10,72.0,366,Canterbury
+wind,2004,R11,72.0,366,Otago
+wind,2004,R12,77.0,366,Southland--Fiordland
+wind,2005,R01,113.0,365,Northland
+wind,2005,R02,103.0,365,Auckland
+wind,2005,R03,138.0,365,Waikato
+wind,2005,R04,165.0,365,Bay of Plenty--Central Plateau
+wind,2005,R05,88.0,365,Gisborne--Hawke's Bay
+wind,2005,R06,115.0,365,Taranaki--Manawatu--Whanganui
+wind,2005,R07,44.0,365,Wellington--Wairarapa
+wind,2005,R08,114.0,365,Nelson--Tasman--Marlborough
+wind,2005,R09,114.0,365,West Coast
+wind,2005,R10,94.0,365,Canterbury
+wind,2005,R11,81.0,365,Otago
+wind,2005,R12,86.0,365,Southland--Fiordland
+wind,2006,R01,113.0,365,Northland
+wind,2006,R02,91.0,365,Auckland
+wind,2006,R03,120.0,365,Waikato
+wind,2006,R04,129.0,365,Bay of Plenty--Central Plateau
+wind,2006,R05,54.0,365,Gisborne--Hawke's Bay
+wind,2006,R06,84.0,365,Taranaki--Manawatu--Whanganui
+wind,2006,R07,38.0,365,Wellington--Wairarapa
+wind,2006,R08,88.0,365,Nelson--Tasman--Marlborough
+wind,2006,R09,85.0,365,West Coast
+wind,2006,R10,69.0,365,Canterbury
+wind,2006,R11,66.0,365,Otago
+wind,2006,R12,64.0,365,Southland--Fiordland
+wind,2007,R01,107.0,365,Northland
+wind,2007,R02,100.0,365,Auckland
+wind,2007,R03,139.0,365,Waikato
+wind,2007,R04,155.0,365,Bay of Plenty--Central Plateau
+wind,2007,R05,75.0,365,Gisborne--Hawke's Bay
+wind,2007,R06,100.0,365,Taranaki--Manawatu--Whanganui
+wind,2007,R07,53.0,365,Wellington--Wairarapa
+wind,2007,R08,109.0,365,Nelson--Tasman--Marlborough
+wind,2007,R09,115.0,365,West Coast
+wind,2007,R10,94.0,365,Canterbury
+wind,2007,R11,96.0,365,Otago
+wind,2007,R12,90.0,365,Southland--Fiordland
+wind,2008,R01,92.0,360,Northland
+wind,2008,R02,75.0,360,Auckland
+wind,2008,R03,98.0,360,Waikato
+wind,2008,R04,132.0,360,Bay of Plenty--Central Plateau
+wind,2008,R05,72.0,360,Gisborne--Hawke's Bay
+wind,2008,R06,90.0,360,Taranaki--Manawatu--Whanganui
+wind,2008,R07,36.0,360,Wellington--Wairarapa
+wind,2008,R08,110.0,360,Nelson--Tasman--Marlborough
+wind,2008,R09,93.0,360,West Coast
+wind,2008,R10,70.0,360,Canterbury
+wind,2008,R11,73.0,360,Otago
+wind,2008,R12,65.0,360,Southland--Fiordland
+wind,2009,R01,84.0,361,Northland
+wind,2009,R02,71.0,361,Auckland
+wind,2009,R03,98.0,361,Waikato
+wind,2009,R04,130.0,361,Bay of Plenty--Central Plateau
+wind,2009,R05,67.0,361,Gisborne--Hawke's Bay
+wind,2009,R06,89.0,361,Taranaki--Manawatu--Whanganui
+wind,2009,R07,36.0,361,Wellington--Wairarapa
+wind,2009,R08,94.0,361,Nelson--Tasman--Marlborough
+wind,2009,R09,80.0,361,West Coast
+wind,2009,R10,66.0,361,Canterbury
+wind,2009,R11,71.0,361,Otago
+wind,2009,R12,65.0,361,Southland--Fiordland
+wind,2010,R01,101.0,365,Northland
+wind,2010,R02,95.0,365,Auckland
+wind,2010,R03,124.0,365,Waikato
+wind,2010,R04,163.0,365,Bay of Plenty--Central Plateau
+wind,2010,R05,81.0,365,Gisborne--Hawke's Bay
+wind,2010,R06,111.0,365,Taranaki--Manawatu--Whanganui
+wind,2010,R07,49.0,365,Wellington--Wairarapa
+wind,2010,R08,101.0,365,Nelson--Tasman--Marlborough
+wind,2010,R09,99.0,365,West Coast
+wind,2010,R10,76.0,365,Canterbury
+wind,2010,R11,81.0,365,Otago
+wind,2010,R12,80.0,365,Southland--Fiordland
+wind,2011,R01,110.0,362,Northland
+wind,2011,R02,101.0,362,Auckland
+wind,2011,R03,124.0,362,Waikato
+wind,2011,R04,147.0,362,Bay of Plenty--Central Plateau
+wind,2011,R05,69.0,362,Gisborne--Hawke's Bay
+wind,2011,R06,101.0,362,Taranaki--Manawatu--Whanganui
+wind,2011,R07,42.0,362,Wellington--Wairarapa
+wind,2011,R08,91.0,362,Nelson--Tasman--Marlborough
+wind,2011,R09,82.0,362,West Coast
+wind,2011,R10,60.0,362,Canterbury
+wind,2011,R11,70.0,362,Otago
+wind,2011,R12,68.0,362,Southland--Fiordland
+wind,2012,R01,95.0,365,Northland
+wind,2012,R02,82.0,365,Auckland
+wind,2012,R03,118.0,365,Waikato
+wind,2012,R04,153.0,365,Bay of Plenty--Central Plateau
+wind,2012,R05,77.0,365,Gisborne--Hawke's Bay
+wind,2012,R06,108.0,365,Taranaki--Manawatu--Whanganui
+wind,2012,R07,47.0,365,Wellington--Wairarapa
+wind,2012,R08,110.0,365,Nelson--Tasman--Marlborough
+wind,2012,R09,104.0,365,West Coast
+wind,2012,R10,83.0,365,Canterbury
+wind,2012,R11,85.0,365,Otago
+wind,2012,R12,77.0,365,Southland--Fiordland
+wind,2013,R01,124.0,362,Northland
+wind,2013,R02,103.0,362,Auckland
+wind,2013,R03,129.0,362,Waikato
+wind,2013,R04,159.0,362,Bay of Plenty--Central Plateau
+wind,2013,R05,82.0,362,Gisborne--Hawke's Bay
+wind,2013,R06,105.0,362,Taranaki--Manawatu--Whanganui
+wind,2013,R07,47.0,362,Wellington--Wairarapa
+wind,2013,R08,100.0,362,Nelson--Tasman--Marlborough
+wind,2013,R09,84.0,362,West Coast
+wind,2013,R10,68.0,362,Canterbury
+wind,2013,R11,63.0,362,Otago
+wind,2013,R12,66.0,362,Southland--Fiordland
+wind,2014,R01,96.0,363,Northland
+wind,2014,R02,84.0,363,Auckland
+wind,2014,R03,107.0,363,Waikato
+wind,2014,R04,145.0,363,Bay of Plenty--Central Plateau
+wind,2014,R05,63.0,363,Gisborne--Hawke's Bay
+wind,2014,R06,96.0,363,Taranaki--Manawatu--Whanganui
+wind,2014,R07,46.0,363,Wellington--Wairarapa
+wind,2014,R08,111.0,363,Nelson--Tasman--Marlborough
+wind,2014,R09,108.0,363,West Coast
+wind,2014,R10,78.0,363,Canterbury
+wind,2014,R11,80.0,363,Otago
+wind,2014,R12,71.0,363,Southland--Fiordland
+wind,2015,R01,110.0,365,Northland
+wind,2015,R02,92.0,365,Auckland
+wind,2015,R03,117.0,365,Waikato
+wind,2015,R04,164.0,365,Bay of Plenty--Central Plateau
+wind,2015,R05,73.0,365,Gisborne--Hawke's Bay
+wind,2015,R06,101.0,365,Taranaki--Manawatu--Whanganui
+wind,2015,R07,29.0,365,Wellington--Wairarapa
+wind,2015,R08,86.0,365,Nelson--Tasman--Marlborough
+wind,2015,R09,73.0,365,West Coast
+wind,2015,R10,41.0,365,Canterbury
+wind,2015,R11,41.0,365,Otago
+wind,2015,R12,39.0,365,Southland--Fiordland
+wind,2016,R01,117.0,366,Northland
+wind,2016,R02,90.0,366,Auckland
+wind,2016,R03,116.0,366,Waikato
+wind,2016,R04,154.0,366,Bay of Plenty--Central Plateau
+wind,2016,R05,66.0,366,Gisborne--Hawke's Bay
+wind,2016,R06,92.0,366,Taranaki--Manawatu--Whanganui
+wind,2016,R07,37.0,366,Wellington--Wairarapa
+wind,2016,R08,104.0,366,Nelson--Tasman--Marlborough
+wind,2016,R09,92.0,366,West Coast
+wind,2016,R10,65.0,366,Canterbury
+wind,2016,R11,64.0,366,Otago
+wind,2016,R12,64.0,366,Southland--Fiordland
+wind,2017,R01,110.0,365,Northland
+wind,2017,R02,108.0,365,Auckland
+wind,2017,R03,138.0,365,Waikato
+wind,2017,R04,177.0,365,Bay of Plenty--Central Plateau
+wind,2017,R05,93.0,365,Gisborne--Hawke's Bay
+wind,2017,R06,131.0,365,Taranaki--Manawatu--Whanganui
+wind,2017,R07,66.0,365,Wellington--Wairarapa
+wind,2017,R08,112.0,365,Nelson--Tasman--Marlborough
+wind,2017,R09,100.0,365,West Coast
+wind,2017,R10,89.0,365,Canterbury
+wind,2017,R11,90.0,365,Otago
+wind,2017,R12,81.0,365,Southland--Fiordland
+wind,2018,R01,133.0,365,Northland
+wind,2018,R02,111.0,365,Auckland
+wind,2018,R03,145.0,365,Waikato
+wind,2018,R04,174.0,365,Bay of Plenty--Central Plateau
+wind,2018,R05,81.0,365,Gisborne--Hawke's Bay
+wind,2018,R06,119.0,365,Taranaki--Manawatu--Whanganui
+wind,2018,R07,45.0,365,Wellington--Wairarapa
+wind,2018,R08,103.0,365,Nelson--Tasman--Marlborough
+wind,2018,R09,90.0,365,West Coast
+wind,2018,R10,84.0,365,Canterbury
+wind,2018,R11,73.0,365,Otago
+wind,2018,R12,73.0,365,Southland--Fiordland
+solar,1990,R01,54.0,364,Northland
+solar,1990,R02,66.0,364,Auckland
+solar,1990,R03,79.0,364,Waikato
+solar,1990,R04,70.0,364,Bay of Plenty--Central Plateau
+solar,1990,R05,69.0,364,Gisborne--Hawke's Bay
+solar,1990,R06,94.0,364,Taranaki--Manawatu--Whanganui
+solar,1990,R07,100.0,364,Wellington--Wairarapa
+solar,1990,R08,98.0,364,Nelson--Tasman--Marlborough
+solar,1990,R09,110.0,364,West Coast
+solar,1990,R10,107.0,364,Canterbury
+solar,1990,R11,115.0,364,Otago
+solar,1990,R12,136.0,364,Southland--Fiordland
+solar,1991,R01,55.0,365,Northland
+solar,1991,R02,63.0,365,Auckland
+solar,1991,R03,73.0,365,Waikato
+solar,1991,R04,72.0,365,Bay of Plenty--Central Plateau
+solar,1991,R05,73.0,365,Gisborne--Hawke's Bay
+solar,1991,R06,102.0,365,Taranaki--Manawatu--Whanganui
+solar,1991,R07,89.0,365,Wellington--Wairarapa
+solar,1991,R08,80.0,365,Nelson--Tasman--Marlborough
+solar,1991,R09,111.0,365,West Coast
+solar,1991,R10,105.0,365,Canterbury
+solar,1991,R11,115.0,365,Otago
+solar,1991,R12,151.0,365,Southland--Fiordland
+solar,1992,R01,63.0,366,Northland
+solar,1992,R02,72.0,366,Auckland
+solar,1992,R03,98.0,366,Waikato
+solar,1992,R04,92.0,366,Bay of Plenty--Central Plateau
+solar,1992,R05,94.0,366,Gisborne--Hawke's Bay
+solar,1992,R06,120.0,366,Taranaki--Manawatu--Whanganui
+solar,1992,R07,121.0,366,Wellington--Wairarapa
+solar,1992,R08,95.0,366,Nelson--Tasman--Marlborough
+solar,1992,R09,94.0,366,West Coast
+solar,1992,R10,113.0,366,Canterbury
+solar,1992,R11,110.0,366,Otago
+solar,1992,R12,133.0,366,Southland--Fiordland
+solar,1993,R01,61.0,365,Northland
+solar,1993,R02,81.0,365,Auckland
+solar,1993,R03,87.0,365,Waikato
+solar,1993,R04,78.0,365,Bay of Plenty--Central Plateau
+solar,1993,R05,83.0,365,Gisborne--Hawke's Bay
+solar,1993,R06,95.0,365,Taranaki--Manawatu--Whanganui
+solar,1993,R07,103.0,365,Wellington--Wairarapa
+solar,1993,R08,80.0,365,Nelson--Tasman--Marlborough
+solar,1993,R09,97.0,365,West Coast
+solar,1993,R10,113.0,365,Canterbury
+solar,1993,R11,100.0,365,Otago
+solar,1993,R12,141.0,365,Southland--Fiordland
+solar,1994,R01,57.0,364,Northland
+solar,1994,R02,55.0,364,Auckland
+solar,1994,R03,73.0,364,Waikato
+solar,1994,R04,80.0,364,Bay of Plenty--Central Plateau
+solar,1994,R05,78.0,364,Gisborne--Hawke's Bay
+solar,1994,R06,105.0,364,Taranaki--Manawatu--Whanganui
+solar,1994,R07,99.0,364,Wellington--Wairarapa
+solar,1994,R08,92.0,364,Nelson--Tasman--Marlborough
+solar,1994,R09,101.0,364,West Coast
+solar,1994,R10,97.0,364,Canterbury
+solar,1994,R11,109.0,364,Otago
+solar,1994,R12,147.0,364,Southland--Fiordland
+solar,1995,R01,70.0,363,Northland
+solar,1995,R02,80.0,363,Auckland
+solar,1995,R03,92.0,363,Waikato
+solar,1995,R04,93.0,363,Bay of Plenty--Central Plateau
+solar,1995,R05,86.0,363,Gisborne--Hawke's Bay
+solar,1995,R06,105.0,363,Taranaki--Manawatu--Whanganui
+solar,1995,R07,111.0,363,Wellington--Wairarapa
+solar,1995,R08,98.0,363,Nelson--Tasman--Marlborough
+solar,1995,R09,113.0,363,West Coast
+solar,1995,R10,106.0,363,Canterbury
+solar,1995,R11,102.0,363,Otago
+solar,1995,R12,144.0,363,Southland--Fiordland
+solar,1996,R01,75.0,366,Northland
+solar,1996,R02,82.0,366,Auckland
+solar,1996,R03,86.0,366,Waikato
+solar,1996,R04,85.0,366,Bay of Plenty--Central Plateau
+solar,1996,R05,92.0,366,Gisborne--Hawke's Bay
+solar,1996,R06,96.0,366,Taranaki--Manawatu--Whanganui
+solar,1996,R07,103.0,366,Wellington--Wairarapa
+solar,1996,R08,87.0,366,Nelson--Tasman--Marlborough
+solar,1996,R09,106.0,366,West Coast
+solar,1996,R10,109.0,366,Canterbury
+solar,1996,R11,108.0,366,Otago
+solar,1996,R12,138.0,366,Southland--Fiordland
+solar,1997,R01,61.0,365,Northland
+solar,1997,R02,73.0,365,Auckland
+solar,1997,R03,81.0,365,Waikato
+solar,1997,R04,70.0,365,Bay of Plenty--Central Plateau
+solar,1997,R05,83.0,365,Gisborne--Hawke's Bay
+solar,1997,R06,97.0,365,Taranaki--Manawatu--Whanganui
+solar,1997,R07,100.0,365,Wellington--Wairarapa
+solar,1997,R08,75.0,365,Nelson--Tasman--Marlborough
+solar,1997,R09,92.0,365,West Coast
+solar,1997,R10,111.0,365,Canterbury
+solar,1997,R11,117.0,365,Otago
+solar,1997,R12,144.0,365,Southland--Fiordland
+solar,1998,R01,84.0,365,Northland
+solar,1998,R02,83.0,365,Auckland
+solar,1998,R03,93.0,365,Waikato
+solar,1998,R04,84.0,365,Bay of Plenty--Central Plateau
+solar,1998,R05,74.0,365,Gisborne--Hawke's Bay
+solar,1998,R06,101.0,365,Taranaki--Manawatu--Whanganui
+solar,1998,R07,99.0,365,Wellington--Wairarapa
+solar,1998,R08,86.0,365,Nelson--Tasman--Marlborough
+solar,1998,R09,100.0,365,West Coast
+solar,1998,R10,94.0,365,Canterbury
+solar,1998,R11,106.0,365,Otago
+solar,1998,R12,139.0,365,Southland--Fiordland
+solar,1999,R01,70.0,363,Northland
+solar,1999,R02,69.0,363,Auckland
+solar,1999,R03,73.0,363,Waikato
+solar,1999,R04,72.0,363,Bay of Plenty--Central Plateau
+solar,1999,R05,81.0,363,Gisborne--Hawke's Bay
+solar,1999,R06,89.0,363,Taranaki--Manawatu--Whanganui
+solar,1999,R07,94.0,363,Wellington--Wairarapa
+solar,1999,R08,73.0,363,Nelson--Tasman--Marlborough
+solar,1999,R09,89.0,363,West Coast
+solar,1999,R10,112.0,363,Canterbury
+solar,1999,R11,108.0,363,Otago
+solar,1999,R12,132.0,363,Southland--Fiordland
+solar,2000,R01,62.0,366,Northland
+solar,2000,R02,63.0,366,Auckland
+solar,2000,R03,68.0,366,Waikato
+solar,2000,R04,74.0,366,Bay of Plenty--Central Plateau
+solar,2000,R05,76.0,366,Gisborne--Hawke's Bay
+solar,2000,R06,80.0,366,Taranaki--Manawatu--Whanganui
+solar,2000,R07,92.0,366,Wellington--Wairarapa
+solar,2000,R08,76.0,366,Nelson--Tasman--Marlborough
+solar,2000,R09,98.0,366,West Coast
+solar,2000,R10,110.0,366,Canterbury
+solar,2000,R11,116.0,366,Otago
+solar,2000,R12,136.0,366,Southland--Fiordland
+solar,2001,R01,72.0,365,Northland
+solar,2001,R02,78.0,365,Auckland
+solar,2001,R03,82.0,365,Waikato
+solar,2001,R04,77.0,365,Bay of Plenty--Central Plateau
+solar,2001,R05,82.0,365,Gisborne--Hawke's Bay
+solar,2001,R06,82.0,365,Taranaki--Manawatu--Whanganui
+solar,2001,R07,96.0,365,Wellington--Wairarapa
+solar,2001,R08,76.0,365,Nelson--Tasman--Marlborough
+solar,2001,R09,89.0,365,West Coast
+solar,2001,R10,101.0,365,Canterbury
+solar,2001,R11,110.0,365,Otago
+solar,2001,R12,138.0,365,Southland--Fiordland
+solar,2002,R01,67.0,364,Northland
+solar,2002,R02,77.0,364,Auckland
+solar,2002,R03,92.0,364,Waikato
+solar,2002,R04,82.0,364,Bay of Plenty--Central Plateau
+solar,2002,R05,76.0,364,Gisborne--Hawke's Bay
+solar,2002,R06,100.0,364,Taranaki--Manawatu--Whanganui
+solar,2002,R07,101.0,364,Wellington--Wairarapa
+solar,2002,R08,79.0,364,Nelson--Tasman--Marlborough
+solar,2002,R09,94.0,364,West Coast
+solar,2002,R10,106.0,364,Canterbury
+solar,2002,R11,101.0,364,Otago
+solar,2002,R12,136.0,364,Southland--Fiordland
+solar,2003,R01,76.0,365,Northland
+solar,2003,R02,76.0,365,Auckland
+solar,2003,R03,80.0,365,Waikato
+solar,2003,R04,77.0,365,Bay of Plenty--Central Plateau
+solar,2003,R05,88.0,365,Gisborne--Hawke's Bay
+solar,2003,R06,92.0,365,Taranaki--Manawatu--Whanganui
+solar,2003,R07,95.0,365,Wellington--Wairarapa
+solar,2003,R08,80.0,365,Nelson--Tasman--Marlborough
+solar,2003,R09,89.0,365,West Coast
+solar,2003,R10,102.0,365,Canterbury
+solar,2003,R11,96.0,365,Otago
+solar,2003,R12,123.0,365,Southland--Fiordland
+solar,2004,R01,58.0,366,Northland
+solar,2004,R02,65.0,366,Auckland
+solar,2004,R03,83.0,366,Waikato
+solar,2004,R04,84.0,366,Bay of Plenty--Central Plateau
+solar,2004,R05,80.0,366,Gisborne--Hawke's Bay
+solar,2004,R06,89.0,366,Taranaki--Manawatu--Whanganui
+solar,2004,R07,112.0,366,Wellington--Wairarapa
+solar,2004,R08,82.0,366,Nelson--Tasman--Marlborough
+solar,2004,R09,89.0,366,West Coast
+solar,2004,R10,106.0,366,Canterbury
+solar,2004,R11,100.0,366,Otago
+solar,2004,R12,141.0,366,Southland--Fiordland
+solar,2005,R01,55.0,365,Northland
+solar,2005,R02,58.0,365,Auckland
+solar,2005,R03,72.0,365,Waikato
+solar,2005,R04,71.0,365,Bay of Plenty--Central Plateau
+solar,2005,R05,86.0,365,Gisborne--Hawke's Bay
+solar,2005,R06,89.0,365,Taranaki--Manawatu--Whanganui
+solar,2005,R07,90.0,365,Wellington--Wairarapa
+solar,2005,R08,79.0,365,Nelson--Tasman--Marlborough
+solar,2005,R09,101.0,365,West Coast
+solar,2005,R10,106.0,365,Canterbury
+solar,2005,R11,104.0,365,Otago
+solar,2005,R12,136.0,365,Southland--Fiordland
+solar,2006,R01,49.0,365,Northland
+solar,2006,R02,57.0,365,Auckland
+solar,2006,R03,69.0,365,Waikato
+solar,2006,R04,75.0,365,Bay of Plenty--Central Plateau
+solar,2006,R05,86.0,365,Gisborne--Hawke's Bay
+solar,2006,R06,89.0,365,Taranaki--Manawatu--Whanganui
+solar,2006,R07,96.0,365,Wellington--Wairarapa
+solar,2006,R08,80.0,365,Nelson--Tasman--Marlborough
+solar,2006,R09,92.0,365,West Coast
+solar,2006,R10,103.0,365,Canterbury
+solar,2006,R11,95.0,365,Otago
+solar,2006,R12,139.0,365,Southland--Fiordland
+solar,2007,R01,69.0,365,Northland
+solar,2007,R02,71.0,365,Auckland
+solar,2007,R03,74.0,365,Waikato
+solar,2007,R04,75.0,365,Bay of Plenty--Central Plateau
+solar,2007,R05,78.0,365,Gisborne--Hawke's Bay
+solar,2007,R06,94.0,365,Taranaki--Manawatu--Whanganui
+solar,2007,R07,97.0,365,Wellington--Wairarapa
+solar,2007,R08,68.0,365,Nelson--Tasman--Marlborough
+solar,2007,R09,89.0,365,West Coast
+solar,2007,R10,95.0,365,Canterbury
+solar,2007,R11,100.0,365,Otago
+solar,2007,R12,147.0,365,Southland--Fiordland
+solar,2008,R01,68.0,360,Northland
+solar,2008,R02,72.0,360,Auckland
+solar,2008,R03,74.0,360,Waikato
+solar,2008,R04,72.0,360,Bay of Plenty--Central Plateau
+solar,2008,R05,78.0,360,Gisborne--Hawke's Bay
+solar,2008,R06,83.0,360,Taranaki--Manawatu--Whanganui
+solar,2008,R07,90.0,360,Wellington--Wairarapa
+solar,2008,R08,77.0,360,Nelson--Tasman--Marlborough
+solar,2008,R09,94.0,360,West Coast
+solar,2008,R10,106.0,360,Canterbury
+solar,2008,R11,113.0,360,Otago
+solar,2008,R12,134.0,360,Southland--Fiordland
+solar,2009,R01,57.0,361,Northland
+solar,2009,R02,67.0,361,Auckland
+solar,2009,R03,78.0,361,Waikato
+solar,2009,R04,78.0,361,Bay of Plenty--Central Plateau
+solar,2009,R05,80.0,361,Gisborne--Hawke's Bay
+solar,2009,R06,102.0,361,Taranaki--Manawatu--Whanganui
+solar,2009,R07,108.0,361,Wellington--Wairarapa
+solar,2009,R08,80.0,361,Nelson--Tasman--Marlborough
+solar,2009,R09,95.0,361,West Coast
+solar,2009,R10,97.0,361,Canterbury
+solar,2009,R11,116.0,361,Otago
+solar,2009,R12,143.0,361,Southland--Fiordland
+solar,2010,R01,54.0,365,Northland
+solar,2010,R02,67.0,365,Auckland
+solar,2010,R03,79.0,365,Waikato
+solar,2010,R04,76.0,365,Bay of Plenty--Central Plateau
+solar,2010,R05,82.0,365,Gisborne--Hawke's Bay
+solar,2010,R06,93.0,365,Taranaki--Manawatu--Whanganui
+solar,2010,R07,101.0,365,Wellington--Wairarapa
+solar,2010,R08,89.0,365,Nelson--Tasman--Marlborough
+solar,2010,R09,113.0,365,West Coast
+solar,2010,R10,109.0,365,Canterbury
+solar,2010,R11,107.0,365,Otago
+solar,2010,R12,153.0,365,Southland--Fiordland
+solar,2011,R01,68.0,362,Northland
+solar,2011,R02,75.0,362,Auckland
+solar,2011,R03,81.0,362,Waikato
+solar,2011,R04,85.0,362,Bay of Plenty--Central Plateau
+solar,2011,R05,84.0,362,Gisborne--Hawke's Bay
+solar,2011,R06,100.0,362,Taranaki--Manawatu--Whanganui
+solar,2011,R07,98.0,362,Wellington--Wairarapa
+solar,2011,R08,86.0,362,Nelson--Tasman--Marlborough
+solar,2011,R09,98.0,362,West Coast
+solar,2011,R10,109.0,362,Canterbury
+solar,2011,R11,107.0,362,Otago
+solar,2011,R12,136.0,362,Southland--Fiordland
+solar,2012,R01,69.0,365,Northland
+solar,2012,R02,66.0,365,Auckland
+solar,2012,R03,66.0,365,Waikato
+solar,2012,R04,67.0,365,Bay of Plenty--Central Plateau
+solar,2012,R05,79.0,365,Gisborne--Hawke's Bay
+solar,2012,R06,85.0,365,Taranaki--Manawatu--Whanganui
+solar,2012,R07,93.0,365,Wellington--Wairarapa
+solar,2012,R08,73.0,365,Nelson--Tasman--Marlborough
+solar,2012,R09,88.0,365,West Coast
+solar,2012,R10,103.0,365,Canterbury
+solar,2012,R11,111.0,365,Otago
+solar,2012,R12,132.0,365,Southland--Fiordland
+solar,2013,R01,50.0,362,Northland
+solar,2013,R02,61.0,362,Auckland
+solar,2013,R03,64.0,362,Waikato
+solar,2013,R04,61.0,362,Bay of Plenty--Central Plateau
+solar,2013,R05,67.0,362,Gisborne--Hawke's Bay
+solar,2013,R06,84.0,362,Taranaki--Manawatu--Whanganui
+solar,2013,R07,87.0,362,Wellington--Wairarapa
+solar,2013,R08,85.0,362,Nelson--Tasman--Marlborough
+solar,2013,R09,106.0,362,West Coast
+solar,2013,R10,104.0,362,Canterbury
+solar,2013,R11,115.0,362,Otago
+solar,2013,R12,136.0,362,Southland--Fiordland
+solar,2014,R01,66.0,363,Northland
+solar,2014,R02,63.0,363,Auckland
+solar,2014,R03,65.0,363,Waikato
+solar,2014,R04,72.0,363,Bay of Plenty--Central Plateau
+solar,2014,R05,81.0,363,Gisborne--Hawke's Bay
+solar,2014,R06,86.0,363,Taranaki--Manawatu--Whanganui
+solar,2014,R07,91.0,363,Wellington--Wairarapa
+solar,2014,R08,76.0,363,Nelson--Tasman--Marlborough
+solar,2014,R09,92.0,363,West Coast
+solar,2014,R10,106.0,363,Canterbury
+solar,2014,R11,103.0,363,Otago
+solar,2014,R12,138.0,363,Southland--Fiordland
+solar,2015,R01,44.0,365,Northland
+solar,2015,R02,57.0,365,Auckland
+solar,2015,R03,67.0,365,Waikato
+solar,2015,R04,67.0,365,Bay of Plenty--Central Plateau
+solar,2015,R05,74.0,365,Gisborne--Hawke's Bay
+solar,2015,R06,100.0,365,Taranaki--Manawatu--Whanganui
+solar,2015,R07,100.0,365,Wellington--Wairarapa
+solar,2015,R08,79.0,365,Nelson--Tasman--Marlborough
+solar,2015,R09,86.0,365,West Coast
+solar,2015,R10,95.0,365,Canterbury
+solar,2015,R11,104.0,365,Otago
+solar,2015,R12,139.0,365,Southland--Fiordland
+solar,2016,R01,58.0,366,Northland
+solar,2016,R02,70.0,366,Auckland
+solar,2016,R03,82.0,366,Waikato
+solar,2016,R04,92.0,366,Bay of Plenty--Central Plateau
+solar,2016,R05,84.0,366,Gisborne--Hawke's Bay
+solar,2016,R06,93.0,366,Taranaki--Manawatu--Whanganui
+solar,2016,R07,93.0,366,Wellington--Wairarapa
+solar,2016,R08,77.0,366,Nelson--Tasman--Marlborough
+solar,2016,R09,95.0,366,West Coast
+solar,2016,R10,104.0,366,Canterbury
+solar,2016,R11,111.0,366,Otago
+solar,2016,R12,144.0,366,Southland--Fiordland
+solar,2017,R01,60.0,365,Northland
+solar,2017,R02,62.0,365,Auckland
+solar,2017,R03,81.0,365,Waikato
+solar,2017,R04,86.0,365,Bay of Plenty--Central Plateau
+solar,2017,R05,87.0,365,Gisborne--Hawke's Bay
+solar,2017,R06,90.0,365,Taranaki--Manawatu--Whanganui
+solar,2017,R07,111.0,365,Wellington--Wairarapa
+solar,2017,R08,87.0,365,Nelson--Tasman--Marlborough
+solar,2017,R09,96.0,365,West Coast
+solar,2017,R10,105.0,365,Canterbury
+solar,2017,R11,107.0,365,Otago
+solar,2017,R12,143.0,365,Southland--Fiordland
+solar,2018,R01,60.0,365,Northland
+solar,2018,R02,64.0,365,Auckland
+solar,2018,R03,81.0,365,Waikato
+solar,2018,R04,80.0,365,Bay of Plenty--Central Plateau
+solar,2018,R05,84.0,365,Gisborne--Hawke's Bay
+solar,2018,R06,93.0,365,Taranaki--Manawatu--Whanganui
+solar,2018,R07,102.0,365,Wellington--Wairarapa
+solar,2018,R08,87.0,365,Nelson--Tasman--Marlborough
+solar,2018,R09,110.0,365,West Coast
+solar,2018,R10,116.0,365,Canterbury
+solar,2018,R11,126.0,365,Otago
+solar,2018,R12,140.0,365,Southland--Fiordland
+compound,1990,R01,6.0,364,Northland
+compound,1990,R02,3.0,364,Auckland
+compound,1990,R03,17.0,364,Waikato
+compound,1990,R04,17.0,364,Bay of Plenty--Central Plateau
+compound,1990,R05,6.0,364,Gisborne--Hawke's Bay
+compound,1990,R06,15.0,364,Taranaki--Manawatu--Whanganui
+compound,1990,R07,8.0,364,Wellington--Wairarapa
+compound,1990,R08,11.0,364,Nelson--Tasman--Marlborough
+compound,1990,R09,11.0,364,West Coast
+compound,1990,R10,28.0,364,Canterbury
+compound,1990,R11,16.0,364,Otago
+compound,1990,R12,25.0,364,Southland--Fiordland
+compound,1991,R01,8.0,365,Northland
+compound,1991,R02,9.0,365,Auckland
+compound,1991,R03,17.0,365,Waikato
+compound,1991,R04,20.0,365,Bay of Plenty--Central Plateau
+compound,1991,R05,13.0,365,Gisborne--Hawke's Bay
+compound,1991,R06,14.0,365,Taranaki--Manawatu--Whanganui
+compound,1991,R07,13.0,365,Wellington--Wairarapa
+compound,1991,R08,17.0,365,Nelson--Tasman--Marlborough
+compound,1991,R09,19.0,365,West Coast
+compound,1991,R10,31.0,365,Canterbury
+compound,1991,R11,35.0,365,Otago
+compound,1991,R12,41.0,365,Southland--Fiordland
+compound,1992,R01,4.0,366,Northland
+compound,1992,R02,4.0,366,Auckland
+compound,1992,R03,17.0,366,Waikato
+compound,1992,R04,18.0,366,Bay of Plenty--Central Plateau
+compound,1992,R05,8.0,366,Gisborne--Hawke's Bay
+compound,1992,R06,19.0,366,Taranaki--Manawatu--Whanganui
+compound,1992,R07,10.0,366,Wellington--Wairarapa
+compound,1992,R08,15.0,366,Nelson--Tasman--Marlborough
+compound,1992,R09,12.0,366,West Coast
+compound,1992,R10,36.0,366,Canterbury
+compound,1992,R11,33.0,366,Otago
+compound,1992,R12,27.0,366,Southland--Fiordland
+compound,1993,R01,10.0,365,Northland
+compound,1993,R02,17.0,365,Auckland
+compound,1993,R03,26.0,365,Waikato
+compound,1993,R04,24.0,365,Bay of Plenty--Central Plateau
+compound,1993,R05,14.0,365,Gisborne--Hawke's Bay
+compound,1993,R06,15.0,365,Taranaki--Manawatu--Whanganui
+compound,1993,R07,12.0,365,Wellington--Wairarapa
+compound,1993,R08,16.0,365,Nelson--Tasman--Marlborough
+compound,1993,R09,13.0,365,West Coast
+compound,1993,R10,27.0,365,Canterbury
+compound,1993,R11,21.0,365,Otago
+compound,1993,R12,15.0,365,Southland--Fiordland
+compound,1994,R01,5.0,364,Northland
+compound,1994,R02,10.0,364,Auckland
+compound,1994,R03,13.0,364,Waikato
+compound,1994,R04,17.0,364,Bay of Plenty--Central Plateau
+compound,1994,R05,8.0,364,Gisborne--Hawke's Bay
+compound,1994,R06,8.0,364,Taranaki--Manawatu--Whanganui
+compound,1994,R07,8.0,364,Wellington--Wairarapa
+compound,1994,R08,17.0,364,Nelson--Tasman--Marlborough
+compound,1994,R09,17.0,364,West Coast
+compound,1994,R10,27.0,364,Canterbury
+compound,1994,R11,26.0,364,Otago
+compound,1994,R12,26.0,364,Southland--Fiordland
+compound,1995,R01,11.0,363,Northland
+compound,1995,R02,6.0,363,Auckland
+compound,1995,R03,18.0,363,Waikato
+compound,1995,R04,26.0,363,Bay of Plenty--Central Plateau
+compound,1995,R05,15.0,363,Gisborne--Hawke's Bay
+compound,1995,R06,13.0,363,Taranaki--Manawatu--Whanganui
+compound,1995,R07,18.0,363,Wellington--Wairarapa
+compound,1995,R08,22.0,363,Nelson--Tasman--Marlborough
+compound,1995,R09,17.0,363,West Coast
+compound,1995,R10,25.0,363,Canterbury
+compound,1995,R11,20.0,363,Otago
+compound,1995,R12,20.0,363,Southland--Fiordland
+compound,1996,R01,6.0,366,Northland
+compound,1996,R02,7.0,366,Auckland
+compound,1996,R03,18.0,366,Waikato
+compound,1996,R04,34.0,366,Bay of Plenty--Central Plateau
+compound,1996,R05,15.0,366,Gisborne--Hawke's Bay
+compound,1996,R06,14.0,366,Taranaki--Manawatu--Whanganui
+compound,1996,R07,17.0,366,Wellington--Wairarapa
+compound,1996,R08,24.0,366,Nelson--Tasman--Marlborough
+compound,1996,R09,11.0,366,West Coast
+compound,1996,R10,39.0,366,Canterbury
+compound,1996,R11,35.0,366,Otago
+compound,1996,R12,33.0,366,Southland--Fiordland
+compound,1997,R01,9.0,365,Northland
+compound,1997,R02,12.0,365,Auckland
+compound,1997,R03,22.0,365,Waikato
+compound,1997,R04,27.0,365,Bay of Plenty--Central Plateau
+compound,1997,R05,17.0,365,Gisborne--Hawke's Bay
+compound,1997,R06,18.0,365,Taranaki--Manawatu--Whanganui
+compound,1997,R07,19.0,365,Wellington--Wairarapa
+compound,1997,R08,14.0,365,Nelson--Tasman--Marlborough
+compound,1997,R09,17.0,365,West Coast
+compound,1997,R10,34.0,365,Canterbury
+compound,1997,R11,35.0,365,Otago
+compound,1997,R12,31.0,365,Southland--Fiordland
+compound,1998,R01,11.0,365,Northland
+compound,1998,R02,11.0,365,Auckland
+compound,1998,R03,17.0,365,Waikato
+compound,1998,R04,20.0,365,Bay of Plenty--Central Plateau
+compound,1998,R05,8.0,365,Gisborne--Hawke's Bay
+compound,1998,R06,18.0,365,Taranaki--Manawatu--Whanganui
+compound,1998,R07,10.0,365,Wellington--Wairarapa
+compound,1998,R08,24.0,365,Nelson--Tasman--Marlborough
+compound,1998,R09,19.0,365,West Coast
+compound,1998,R10,35.0,365,Canterbury
+compound,1998,R11,26.0,365,Otago
+compound,1998,R12,32.0,365,Southland--Fiordland
+compound,1999,R01,11.0,363,Northland
+compound,1999,R02,10.0,363,Auckland
+compound,1999,R03,13.0,363,Waikato
+compound,1999,R04,17.0,363,Bay of Plenty--Central Plateau
+compound,1999,R05,6.0,363,Gisborne--Hawke's Bay
+compound,1999,R06,12.0,363,Taranaki--Manawatu--Whanganui
+compound,1999,R07,9.0,363,Wellington--Wairarapa
+compound,1999,R08,13.0,363,Nelson--Tasman--Marlborough
+compound,1999,R09,13.0,363,West Coast
+compound,1999,R10,37.0,363,Canterbury
+compound,1999,R11,26.0,363,Otago
+compound,1999,R12,18.0,363,Southland--Fiordland
+compound,2000,R01,8.0,366,Northland
+compound,2000,R02,11.0,366,Auckland
+compound,2000,R03,8.0,366,Waikato
+compound,2000,R04,15.0,366,Bay of Plenty--Central Plateau
+compound,2000,R05,7.0,366,Gisborne--Hawke's Bay
+compound,2000,R06,9.0,366,Taranaki--Manawatu--Whanganui
+compound,2000,R07,3.0,366,Wellington--Wairarapa
+compound,2000,R08,15.0,366,Nelson--Tasman--Marlborough
+compound,2000,R09,13.0,366,West Coast
+compound,2000,R10,38.0,366,Canterbury
+compound,2000,R11,26.0,366,Otago
+compound,2000,R12,29.0,366,Southland--Fiordland
+compound,2001,R01,13.0,365,Northland
+compound,2001,R02,10.0,365,Auckland
+compound,2001,R03,17.0,365,Waikato
+compound,2001,R04,21.0,365,Bay of Plenty--Central Plateau
+compound,2001,R05,12.0,365,Gisborne--Hawke's Bay
+compound,2001,R06,10.0,365,Taranaki--Manawatu--Whanganui
+compound,2001,R07,11.0,365,Wellington--Wairarapa
+compound,2001,R08,16.0,365,Nelson--Tasman--Marlborough
+compound,2001,R09,6.0,365,West Coast
+compound,2001,R10,35.0,365,Canterbury
+compound,2001,R11,31.0,365,Otago
+compound,2001,R12,32.0,365,Southland--Fiordland
+compound,2002,R01,10.0,364,Northland
+compound,2002,R02,6.0,364,Auckland
+compound,2002,R03,13.0,364,Waikato
+compound,2002,R04,18.0,364,Bay of Plenty--Central Plateau
+compound,2002,R05,4.0,364,Gisborne--Hawke's Bay
+compound,2002,R06,6.0,364,Taranaki--Manawatu--Whanganui
+compound,2002,R07,8.0,364,Wellington--Wairarapa
+compound,2002,R08,15.0,364,Nelson--Tasman--Marlborough
+compound,2002,R09,7.0,364,West Coast
+compound,2002,R10,30.0,364,Canterbury
+compound,2002,R11,16.0,364,Otago
+compound,2002,R12,18.0,364,Southland--Fiordland
+compound,2003,R01,13.0,365,Northland
+compound,2003,R02,6.0,365,Auckland
+compound,2003,R03,15.0,365,Waikato
+compound,2003,R04,19.0,365,Bay of Plenty--Central Plateau
+compound,2003,R05,9.0,365,Gisborne--Hawke's Bay
+compound,2003,R06,11.0,365,Taranaki--Manawatu--Whanganui
+compound,2003,R07,10.0,365,Wellington--Wairarapa
+compound,2003,R08,12.0,365,Nelson--Tasman--Marlborough
+compound,2003,R09,9.0,365,West Coast
+compound,2003,R10,26.0,365,Canterbury
+compound,2003,R11,17.0,365,Otago
+compound,2003,R12,21.0,365,Southland--Fiordland
+compound,2004,R01,12.0,366,Northland
+compound,2004,R02,11.0,366,Auckland
+compound,2004,R03,19.0,366,Waikato
+compound,2004,R04,17.0,366,Bay of Plenty--Central Plateau
+compound,2004,R05,15.0,366,Gisborne--Hawke's Bay
+compound,2004,R06,11.0,366,Taranaki--Manawatu--Whanganui
+compound,2004,R07,15.0,366,Wellington--Wairarapa
+compound,2004,R08,12.0,366,Nelson--Tasman--Marlborough
+compound,2004,R09,7.0,366,West Coast
+compound,2004,R10,27.0,366,Canterbury
+compound,2004,R11,20.0,366,Otago
+compound,2004,R12,30.0,366,Southland--Fiordland
+compound,2005,R01,3.0,365,Northland
+compound,2005,R02,4.0,365,Auckland
+compound,2005,R03,18.0,365,Waikato
+compound,2005,R04,24.0,365,Bay of Plenty--Central Plateau
+compound,2005,R05,14.0,365,Gisborne--Hawke's Bay
+compound,2005,R06,17.0,365,Taranaki--Manawatu--Whanganui
+compound,2005,R07,10.0,365,Wellington--Wairarapa
+compound,2005,R08,19.0,365,Nelson--Tasman--Marlborough
+compound,2005,R09,19.0,365,West Coast
+compound,2005,R10,37.0,365,Canterbury
+compound,2005,R11,23.0,365,Otago
+compound,2005,R12,29.0,365,Southland--Fiordland
+compound,2006,R01,8.0,365,Northland
+compound,2006,R02,7.0,365,Auckland
+compound,2006,R03,19.0,365,Waikato
+compound,2006,R04,19.0,365,Bay of Plenty--Central Plateau
+compound,2006,R05,15.0,365,Gisborne--Hawke's Bay
+compound,2006,R06,11.0,365,Taranaki--Manawatu--Whanganui
+compound,2006,R07,17.0,365,Wellington--Wairarapa
+compound,2006,R08,15.0,365,Nelson--Tasman--Marlborough
+compound,2006,R09,18.0,365,West Coast
+compound,2006,R10,40.0,365,Canterbury
+compound,2006,R11,30.0,365,Otago
+compound,2006,R12,30.0,365,Southland--Fiordland
+compound,2007,R01,7.0,365,Northland
+compound,2007,R02,5.0,365,Auckland
+compound,2007,R03,13.0,365,Waikato
+compound,2007,R04,13.0,365,Bay of Plenty--Central Plateau
+compound,2007,R05,11.0,365,Gisborne--Hawke's Bay
+compound,2007,R06,8.0,365,Taranaki--Manawatu--Whanganui
+compound,2007,R07,11.0,365,Wellington--Wairarapa
+compound,2007,R08,14.0,365,Nelson--Tasman--Marlborough
+compound,2007,R09,16.0,365,West Coast
+compound,2007,R10,36.0,365,Canterbury
+compound,2007,R11,34.0,365,Otago
+compound,2007,R12,44.0,365,Southland--Fiordland
+compound,2008,R01,15.0,360,Northland
+compound,2008,R02,7.0,360,Auckland
+compound,2008,R03,11.0,360,Waikato
+compound,2008,R04,12.0,360,Bay of Plenty--Central Plateau
+compound,2008,R05,7.0,360,Gisborne--Hawke's Bay
+compound,2008,R06,10.0,360,Taranaki--Manawatu--Whanganui
+compound,2008,R07,8.0,360,Wellington--Wairarapa
+compound,2008,R08,9.0,360,Nelson--Tasman--Marlborough
+compound,2008,R09,14.0,360,West Coast
+compound,2008,R10,24.0,360,Canterbury
+compound,2008,R11,26.0,360,Otago
+compound,2008,R12,22.0,360,Southland--Fiordland
+compound,2009,R01,7.0,361,Northland
+compound,2009,R02,3.0,361,Auckland
+compound,2009,R03,12.0,361,Waikato
+compound,2009,R04,18.0,361,Bay of Plenty--Central Plateau
+compound,2009,R05,11.0,361,Gisborne--Hawke's Bay
+compound,2009,R06,12.0,361,Taranaki--Manawatu--Whanganui
+compound,2009,R07,6.0,361,Wellington--Wairarapa
+compound,2009,R08,22.0,361,Nelson--Tasman--Marlborough
+compound,2009,R09,16.0,361,West Coast
+compound,2009,R10,30.0,361,Canterbury
+compound,2009,R11,30.0,361,Otago
+compound,2009,R12,28.0,361,Southland--Fiordland
+compound,2010,R01,6.0,365,Northland
+compound,2010,R02,9.0,365,Auckland
+compound,2010,R03,19.0,365,Waikato
+compound,2010,R04,24.0,365,Bay of Plenty--Central Plateau
+compound,2010,R05,11.0,365,Gisborne--Hawke's Bay
+compound,2010,R06,18.0,365,Taranaki--Manawatu--Whanganui
+compound,2010,R07,16.0,365,Wellington--Wairarapa
+compound,2010,R08,18.0,365,Nelson--Tasman--Marlborough
+compound,2010,R09,16.0,365,West Coast
+compound,2010,R10,37.0,365,Canterbury
+compound,2010,R11,41.0,365,Otago
+compound,2010,R12,39.0,365,Southland--Fiordland
+compound,2011,R01,9.0,362,Northland
+compound,2011,R02,7.0,362,Auckland
+compound,2011,R03,10.0,362,Waikato
+compound,2011,R04,20.0,362,Bay of Plenty--Central Plateau
+compound,2011,R05,10.0,362,Gisborne--Hawke's Bay
+compound,2011,R06,14.0,362,Taranaki--Manawatu--Whanganui
+compound,2011,R07,10.0,362,Wellington--Wairarapa
+compound,2011,R08,15.0,362,Nelson--Tasman--Marlborough
+compound,2011,R09,11.0,362,West Coast
+compound,2011,R10,25.0,362,Canterbury
+compound,2011,R11,24.0,362,Otago
+compound,2011,R12,23.0,362,Southland--Fiordland
+compound,2012,R01,10.0,365,Northland
+compound,2012,R02,9.0,365,Auckland
+compound,2012,R03,13.0,365,Waikato
+compound,2012,R04,11.0,365,Bay of Plenty--Central Plateau
+compound,2012,R05,8.0,365,Gisborne--Hawke's Bay
+compound,2012,R06,15.0,365,Taranaki--Manawatu--Whanganui
+compound,2012,R07,14.0,365,Wellington--Wairarapa
+compound,2012,R08,15.0,365,Nelson--Tasman--Marlborough
+compound,2012,R09,12.0,365,West Coast
+compound,2012,R10,34.0,365,Canterbury
+compound,2012,R11,27.0,365,Otago
+compound,2012,R12,24.0,365,Southland--Fiordland
+compound,2013,R01,8.0,362,Northland
+compound,2013,R02,8.0,362,Auckland
+compound,2013,R03,20.0,362,Waikato
+compound,2013,R04,18.0,362,Bay of Plenty--Central Plateau
+compound,2013,R05,10.0,362,Gisborne--Hawke's Bay
+compound,2013,R06,14.0,362,Taranaki--Manawatu--Whanganui
+compound,2013,R07,14.0,362,Wellington--Wairarapa
+compound,2013,R08,21.0,362,Nelson--Tasman--Marlborough
+compound,2013,R09,19.0,362,West Coast
+compound,2013,R10,31.0,362,Canterbury
+compound,2013,R11,24.0,362,Otago
+compound,2013,R12,28.0,362,Southland--Fiordland
+compound,2014,R01,9.0,363,Northland
+compound,2014,R02,6.0,363,Auckland
+compound,2014,R03,13.0,363,Waikato
+compound,2014,R04,17.0,363,Bay of Plenty--Central Plateau
+compound,2014,R05,7.0,363,Gisborne--Hawke's Bay
+compound,2014,R06,8.0,363,Taranaki--Manawatu--Whanganui
+compound,2014,R07,4.0,363,Wellington--Wairarapa
+compound,2014,R08,14.0,363,Nelson--Tasman--Marlborough
+compound,2014,R09,11.0,363,West Coast
+compound,2014,R10,23.0,363,Canterbury
+compound,2014,R11,20.0,363,Otago
+compound,2014,R12,23.0,363,Southland--Fiordland
+compound,2015,R01,3.0,365,Northland
+compound,2015,R02,4.0,365,Auckland
+compound,2015,R03,9.0,365,Waikato
+compound,2015,R04,17.0,365,Bay of Plenty--Central Plateau
+compound,2015,R05,9.0,365,Gisborne--Hawke's Bay
+compound,2015,R06,13.0,365,Taranaki--Manawatu--Whanganui
+compound,2015,R07,4.0,365,Wellington--Wairarapa
+compound,2015,R08,8.0,365,Nelson--Tasman--Marlborough
+compound,2015,R09,7.0,365,West Coast
+compound,2015,R10,11.0,365,Canterbury
+compound,2015,R11,8.0,365,Otago
+compound,2015,R12,9.0,365,Southland--Fiordland
+compound,2016,R01,9.0,366,Northland
+compound,2016,R02,8.0,366,Auckland
+compound,2016,R03,10.0,366,Waikato
+compound,2016,R04,26.0,366,Bay of Plenty--Central Plateau
+compound,2016,R05,13.0,366,Gisborne--Hawke's Bay
+compound,2016,R06,11.0,366,Taranaki--Manawatu--Whanganui
+compound,2016,R07,8.0,366,Wellington--Wairarapa
+compound,2016,R08,14.0,366,Nelson--Tasman--Marlborough
+compound,2016,R09,14.0,366,West Coast
+compound,2016,R10,20.0,366,Canterbury
+compound,2016,R11,18.0,366,Otago
+compound,2016,R12,23.0,366,Southland--Fiordland
+compound,2017,R01,8.0,365,Northland
+compound,2017,R02,12.0,365,Auckland
+compound,2017,R03,26.0,365,Waikato
+compound,2017,R04,34.0,365,Bay of Plenty--Central Plateau
+compound,2017,R05,22.0,365,Gisborne--Hawke's Bay
+compound,2017,R06,25.0,365,Taranaki--Manawatu--Whanganui
+compound,2017,R07,22.0,365,Wellington--Wairarapa
+compound,2017,R08,24.0,365,Nelson--Tasman--Marlborough
+compound,2017,R09,17.0,365,West Coast
+compound,2017,R10,39.0,365,Canterbury
+compound,2017,R11,36.0,365,Otago
+compound,2017,R12,32.0,365,Southland--Fiordland
+compound,2018,R01,8.0,365,Northland
+compound,2018,R02,7.0,365,Auckland
+compound,2018,R03,15.0,365,Waikato
+compound,2018,R04,19.0,365,Bay of Plenty--Central Plateau
+compound,2018,R05,17.0,365,Gisborne--Hawke's Bay
+compound,2018,R06,12.0,365,Taranaki--Manawatu--Whanganui
+compound,2018,R07,9.0,365,Wellington--Wairarapa
+compound,2018,R08,18.0,365,Nelson--Tasman--Marlborough
+compound,2018,R09,12.0,365,West Coast
+compound,2018,R10,35.0,365,Canterbury
+compound,2018,R11,29.0,365,Otago
+compound,2018,R12,27.0,365,Southland--Fiordland
