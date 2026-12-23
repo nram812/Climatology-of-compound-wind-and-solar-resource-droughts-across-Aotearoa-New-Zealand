@@ -58,6 +58,11 @@ def test_table_s2_verified_sites_and_cities():
     for name in list(sites["site_name"]) + list(hydro["site_name"]) + list(cities["site_name"]):
         clean = name.replace("–", "--").replace("&", r"\&")
         assert clean in tex, f"Missing {clean!r} in locations.tex"
+    # Combined GitHub site CSV has all 72 infrastructure entries and non-empty source URLs
+    pub = cat.table("nz_renewable_sites")
+    assert len(pub) == 72
+    assert pub["source_url"].astype(str).str.startswith("http").all()
+    assert "Mount Stuart" in set(pub["site_name"]) and "Mount Stewart" not in set(pub["site_name"])
     # Confirm VCSN rain_bc climatology and all 4 daily variables are complete (no all-NaN sites)
     stats = cat.table("vcsn_daily_stats")
     assert len(stats) == 104  # 13 points x 2 years x 4 variables

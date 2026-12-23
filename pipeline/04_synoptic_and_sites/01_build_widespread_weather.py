@@ -19,12 +19,15 @@ import sys
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-STEPS = [
-    "scripts/widespread_temperature.py",
-    "scripts/widespread_circulation.py",
-    "scripts/widespread_era5.py",
-    "scripts/seasonal_peaks.py",
-    "scripts/island_weather_summary.py",
+STEPS: list[tuple[str, ...]] = [
+    ("scripts/widespread_temperature.py", "temperature"),
+    ("scripts/widespread_temperature.py", "rainfall"),
+    ("scripts/widespread_circulation.py",),
+    ("scripts/widespread_era5.py",),
+    ("scripts/seasonal_peaks.py", "land"),
+    ("scripts/seasonal_peaks.py", "era5"),
+    ("scripts/island_weather_summary.py",),
+    ("scripts/island_weather_summary.py", "--seasonal"),
 ]
 
 
@@ -33,8 +36,11 @@ def main() -> None:
     parser.add_argument("--dry-run", action="store_true", help="Print commands without executing")
     args = parser.parse_args()
 
-    for rel in STEPS:
-        cmd = [sys.executable, str(REPO_ROOT / rel)]
+    for rel, *extra_args in STEPS:
+        script_path = REPO_ROOT / rel
+        if not script_path.exists():
+            raise FileNotFoundError(f"Expected weather builder script not found: {script_path}")
+        cmd = [sys.executable, str(script_path), *extra_args]
         print("+", " ".join(cmd), flush=True)
         if not args.dry_run:
             subprocess.run(cmd, check=True)
