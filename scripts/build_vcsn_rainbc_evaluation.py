@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import argparse
+import os
 import sys
 import time
 from pathlib import Path
@@ -25,23 +27,26 @@ YEARS = range(1990, 2019)
 CASE_YEARS = (2011, 2013)
 
 
-def vcsn_path(variable: str, year: int) -> Path:
+def vcsn_path(variable: str, year: int, vcsn_root: Path = VCSN) -> Path:
     return {
-        "wind": VCSN / "wind" / f"VCSN_WIND_{year}.nc",
-        "rainfall_bc": VCSN / "precbc" / f"VCSN_Rainbc5k_{year}.nc",
-        "solar": VCSN / "srad" / f"VCSN_SRad5k_{year}.nc",
-        "tmin": VCSN / "tmin" / f"VCSN_Tmin5k_{year}.nc",
-        "tmax": VCSN / "tmax" / f"VCSN_Tmax5k_{year}.nc",
+        "wind": vcsn_root / "wind" / f"VCSN_WIND_{year}.nc",
+        "rainfall_bc": vcsn_root / "precbc" / f"VCSN_Rainbc5k_{year}.nc",
+        "solar": vcsn_root / "srad" / f"VCSN_SRad5k_{year}.nc",
+        "tmin": vcsn_root / "tmin" / f"VCSN_Tmin5k_{year}.nc",
+        "tmax": vcsn_root / "tmax" / f"VCSN_Tmax5k_{year}.nc",
     }[variable]
 
 
-def build_rain_bc_climatology(eval_ds: xr.Dataset) -> tuple[np.ndarray, np.ndarray]:
+def build_rain_bc_climatology(
+    eval_ds: xr.Dataset,
+    vcsn_root: Path = VCSN,
+) -> tuple[np.ndarray, np.ndarray]:
     """Compute 1990–2018 VCSN rain_bc annual mean interpolated bilinearly to NZRA land cells."""
     t0 = time.time()
     annual = []
     lat_v = lon_v = None
     for yr in YEARS:
-        with nc.Dataset(vcsn_path("rainfall_bc", yr)) as f:
+        with nc.Dataset(vcsn_path("rainfall_bc", yr, vcsn_root)) as f:
             if lat_v is None:
                 lat_v = np.asarray(f.variables["latitude"][:], dtype=float)
                 lon_v = np.asarray(f.variables["longitude"][:], dtype=float)
@@ -78,16 +83,22 @@ def build_rain_bc_climatology(eval_ds: xr.Dataset) -> tuple[np.ndarray, np.ndarr
     return linear, fallback
 
 
-def build_evaluation_points(core: xr.Dataset) -> pd.DataFrame:
-    verified = pd.read_csv(OUT / "verified_wind_solar_sites.csv")
+def build_evaluation_points(
+    core: xr.Dataset,
+    *,
+    verified_sites_path: Path | None = None,
+    diag_points_path: Path | None = None,
+    vcsn_root: Path = VCSN,
+) -> pd.DataFrame:
+    verified = pd.read_csv(verified_sites_path or (OUT / "verified_wind_solar_sites.csv"))
     wind_names = ["Harapaki", "Kaiwera Downs", "Te Āpiti", "Tararua (I–III)"]
     wind = verified[verified["site_name"].isin(wind_names)].copy()
     wind["order"] = wind["site_name"].map({n: i for i, n in enumerate(wind_names)})
     wind = wind.sort_values("order")
 
-    diag = pd.read_csv(NZRA / "nzra_vcsn_diagnostic_points.csv")
+    diag = pd.read_csv(diag_points_path or (NZRA / "nzra_vcsn_diagnostic_points.csv"))
 
-    with xr.open_dataset(vcsn_path("wind", 2013)) as ds_el:
+    with xr.open_dataset(vcsn_path("wind", 2013, vcsn_root)) as ds_el:
         elev = ds_el.elevation.sortby("latitude").sortby("longitude")
         vlon, vlat = np.meshgrid(elev.longitude.values, elev.latitude.values)
         fin = np.isfinite(elev.values)
@@ -127,7 +138,11 @@ def build_evaluation_points(core: xr.Dataset) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def extract_vcsn_series(year: int, points: pd.DataFrame) -> dict[str, tuple[pd.DatetimeIndex, np.ndarray]]:
+def extract_vcsn_series(
+    year: int,
+    points: pd.DataFrame,
+    vcsn_root: Path = VCSN,
+) -> dict[str, tuple[pd.DatetimeIndex, np.ndarray]]:
     """Fast bilinear + nearest-fallback interpolation of daily VCSN to 13 points."""
     pts_lat = points["nzra_latitude"].to_numpy(dtype=float)
     pts_lon = points["nzra_longitude"].to_numpy(dtype=float)
@@ -174,11 +189,11 @@ def extract_vcsn_series(year: int, points: pd.DataFrame) -> dict[str, tuple[pd.D
             out[:, k] = val
         return out
 
-    tw, lat, lon, aw = read_var(vcsn_path("wind", year), "ws10")
-    ttn, lat_t, lon_t, atn = read_var(vcsn_path("tmin", year), "tmin")
-    ttx, _, _, atx = read_var(vcsn_path("tmax", year), "tmax")
-    ts, lat_s, lon_s, asr = read_var(vcsn_path("solar", year), "srad")
-    tr, lat_r, lon_r, ar = read_var(vcsn_path("rainfall_bc", year), "precipitation_amount")
+    tw, lat, lon, aw = read_var(vcsn_path("wind", year, vcsn_root), "ws10")
+    ttn, lat_t, lon_t, atn = read_var(vcsn_path("tmin", year, vcsn_root), "tmin")
+    ttx, _, _, atx = read_var(vcsn_path("tmax", year, vcsn_root), "tmax")
+    ts, lat_s, lon_s, asr = read_var(vcsn_path("solar", year, vcsn_root), "srad")
+    tr, lat_r, lon_r, ar = read_var(vcsn_path("rainfall_bc", year, vcsn_root), "precipitation_amount")
 
     return {
         "wind_speed_10m": (tw, interp_3d(lat, lon, aw)),
@@ -188,12 +203,126 @@ def extract_vcsn_series(year: int, points: pd.DataFrame) -> dict[str, tuple[pd.D
     }
 
 
-def main() -> None:
-    clim_path = OUT / "vcsn_climatology_rainbc.nc"
-    if not clim_path.exists():
-        eval_ds = xr.open_dataset(NZRA / "nzra_vcsn_climatology_evaluation.nc").load()
+def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--config", type=Path, default=None, help="Optional dataset catalog YAML")
+    parser.add_argument(
+        "--base-climatology",
+        type=Path,
+        default=Path(os.environ["VCSN_BASE_CLIMATOLOGY"]) if "VCSN_BASE_CLIMATOLOGY" in os.environ else None,
+        help="Path to base NZRA-VCSN climatology NetCDF; env: VCSN_BASE_CLIMATOLOGY",
+    )
+    parser.add_argument(
+        "--vcsn-root",
+        type=Path,
+        default=Path(os.environ["VCSN_ROOT"]) if "VCSN_ROOT" in os.environ else None,
+        help="Override VCSN archive root directory; env: VCSN_ROOT",
+    )
+    parser.add_argument(
+        "--output-dir",
+        type=Path,
+        default=None,
+        help="Override output directory (defaults to catalog 'local' root)",
+    )
+    parser.add_argument(
+        "--force-rebuild-rainbc",
+        action="store_true",
+        help="Recompute vcsn_climatology_rainbc.nc even if a cached file already exists",
+    )
+    return parser.parse_args(argv)
+
+
+def _validate_cached_climatology(cached: xr.Dataset, base_path: Path) -> None:
+    """Validate cached rain_bc climatology against required variables and base coordinates."""
+    required_vars = {
+        "nzra_wind_speed_10m",
+        "vcsn_wind_speed_10m",
+        "nzra_temperature",
+        "vcsn_temperature",
+        "nzra_rainfall",
+        "vcsn_rainfall",
+        "vcsn_rainfall_bc",
+        "bias_rainfall_bc",
+        "nzra_surface_downward_shortwave",
+        "vcsn_surface_downward_shortwave",
+    }
+    missing_vars = sorted(required_vars - set(cached.data_vars))
+    if missing_vars:
+        raise ValueError(
+            f"Cached rain_bc climatology is missing variables {missing_vars}; "
+            "re-run with --force-rebuild-rainbc."
+        )
+    if base_path.exists():
+        with xr.open_dataset(base_path) as base:
+            if cached.sizes.get("cell") != base.sizes.get("cell"):
+                raise ValueError(
+                    f"Cached rain_bc climatology cell count ({cached.sizes.get('cell')}) does not "
+                    f"match base climatology ({base.sizes.get('cell')}); re-run with --force-rebuild-rainbc."
+                )
+            for coord in ("latitude", "longitude"):
+                if not np.allclose(cached[coord].values, base[coord].values, equal_nan=True):
+                    raise ValueError(
+                        f"Cached rain_bc climatology '{coord}' coordinates do not match {base_path}; "
+                        "re-run with --force-rebuild-rainbc."
+                    )
+
+
+def main(argv: list[str] | None = None) -> None:
+    args = parse_args(argv)
+    cat = Catalog(args.config) if args.config is not None else _CAT
+    out_dir = args.output_dir if args.output_dir is not None else cat.roots["local"]
+    nzra_dir = cat.roots["nzra"]
+    vcsn_root = args.vcsn_root if args.vcsn_root is not None else cat.roots["vcsn"]
+    base_clim_path = (
+        args.base_climatology
+        if args.base_climatology is not None
+        else (nzra_dir / "nzra_vcsn_climatology_evaluation.nc")
+    )
+    out_dir.mkdir(parents=True, exist_ok=True)
+    clim_path = out_dir / "vcsn_climatology_rainbc.nc"
+
+    verified_sites_path = out_dir / "verified_wind_solar_sites.csv"
+    if not verified_sites_path.exists():
+        verified_sites_path = cat.roots["local"] / "verified_wind_solar_sites.csv"
+    diag_points_path = nzra_dir / "nzra_vcsn_diagnostic_points.csv"
+    core_path = nzra_dir / "nzra_daily_core.zarr"
+
+    missing_inputs: list[str] = []
+    if args.force_rebuild_rainbc or not clim_path.exists():
+        if not base_clim_path.exists():
+            missing_inputs.append(
+                f"  - Base VCSN climatology (--base-climatology / VCSN_BASE_CLIMATOLOGY): {base_clim_path}"
+            )
+        missing_rain = [
+            str(vcsn_path("rainfall_bc", yr, vcsn_root))
+            for yr in YEARS
+            if not vcsn_path("rainfall_bc", yr, vcsn_root).exists()
+        ]
+        if missing_rain:
+            missing_inputs.append(
+                f"  - VCSN annual rain_bc files ({len(missing_rain)} missing under {vcsn_root}, e.g. {missing_rain[0]})"
+            )
+    for label, path in (
+        ("Verified wind/solar sites CSV", verified_sites_path),
+        ("NZRA-VCSN diagnostic points CSV", diag_points_path),
+        ("NZRA daily core Zarr store", core_path),
+    ):
+        if not path.exists():
+            missing_inputs.append(f"  - {label}: {path}")
+    for yr in CASE_YEARS:
+        for var in ("wind", "tmin", "tmax", "solar", "rainfall_bc"):
+            p = vcsn_path(var, yr, vcsn_root)
+            if not p.exists():
+                missing_inputs.append(f"  - VCSN {var} ({yr}): {p}")
+    if missing_inputs:
+        raise FileNotFoundError(
+            "Missing required input(s) for build_vcsn_rainbc_evaluation.py:\n" + "\n".join(missing_inputs)
+        )
+
+    if args.force_rebuild_rainbc or not clim_path.exists():
+        eval_ds = xr.open_dataset(base_clim_path).load()
         print("Computing 1990–2018 VCSN rain_bc climatology...", flush=True)
-        vcsn_bc, bc_fallback = build_rain_bc_climatology(eval_ds)
+        vcsn_bc, bc_fallback = build_rain_bc_climatology(eval_ds, vcsn_root=vcsn_root)
         eval_ds["vcsn_rainfall_bc"] = ("cell", vcsn_bc)
         eval_ds["bias_rainfall_bc"] = ("cell", (eval_ds["nzra_rainfall"].values - vcsn_bc).astype(np.float32))
         eval_ds["vcsn_rainfall_bc_nearest_fallback"] = ("cell", bc_fallback)
@@ -201,10 +330,13 @@ def main() -> None:
             "VCSN bias-corrected rainfall (VCSN_Rainbc5k, Tait et al. 2012) 1990–2018 annual totals, "
             "bilinearly interpolated to NZRA land cells with coastal nearest-finite fallback."
         )
+        eval_ds.attrs["rainfall_bc_period"] = f"{YEARS.start}-{YEARS.stop - 1}"
+        eval_ds.attrs["base_climatology_file"] = base_clim_path.name
         eval_ds.to_netcdf(clim_path)
     else:
         eval_ds = xr.open_dataset(clim_path).load()
-        print(f"Using existing {clim_path.name}", flush=True)
+        _validate_cached_climatology(eval_ds, base_clim_path)
+        print(f"Using validated existing {clim_path.name}", flush=True)
 
     specs = [
         ("wind_speed_10m", "nzra_wind_speed_10m", "vcsn_wind_speed_10m", "m s-1"),
@@ -231,13 +363,18 @@ def main() -> None:
             "pattern_correlation": float(np.corrcoef(m[fin], r[fin])[0, 1]),
         })
     metrics_df = pd.DataFrame(m_rows)
-    metrics_df.to_csv(OUT / "vcsn_climatology_metrics.csv", index=False)
+    metrics_df.to_csv(out_dir / "vcsn_climatology_metrics.csv", index=False)
 
     t0 = time.time()
     print("Extracting 2011 & 2013 daily NZRA vs VCSN (wind, temp, shortwave, rain_bc)...", flush=True)
-    core = xr.open_zarr(NZRA / "nzra_daily_core.zarr", consolidated=True, chunks=None)
-    points = build_evaluation_points(core)
-    points.to_csv(OUT / "vcsn_evaluation_points.csv", index=False)
+    core = xr.open_zarr(core_path, consolidated=True, chunks=None)
+    points = build_evaluation_points(
+        core,
+        verified_sites_path=verified_sites_path,
+        diag_points_path=diag_points_path,
+        vcsn_root=vcsn_root,
+    )
+    points.to_csv(out_dir / "vcsn_evaluation_points.csv", index=False)
 
     cells = points["nzra_cell"].to_numpy(dtype=int)
     var_specs = [
@@ -249,7 +386,7 @@ def main() -> None:
     daily_rows = []
     for year in CASE_YEARS:
         nz = core[[v for v, _ in var_specs]].sel(time=slice(f"{year}-01-01", f"{year}-12-31")).isel(cell=cells).load()
-        vc = extract_vcsn_series(year, points)
+        vc = extract_vcsn_series(year, points, vcsn_root=vcsn_root)
         nd = pd.DatetimeIndex(nz.time.values).normalize()
         n_lookup = pd.Series(np.arange(len(nd)), index=nd)
         for var, unit in var_specs:
@@ -272,7 +409,7 @@ def main() -> None:
                     })
         print(f"  Completed {year} in {time.time()-t0:.1f}s", flush=True)
     daily_df = pd.DataFrame(daily_rows)
-    daily_df.to_parquet(OUT / "vcsn_site_daily_all.parquet", index=False)
+    daily_df.to_parquet(out_dir / "vcsn_site_daily_all.parquet", index=False)
 
     stat_rows = []
     for (year, ptype, pname, var, unit), grp in daily_df.groupby(
@@ -289,7 +426,7 @@ def main() -> None:
             "mae": float(np.abs(diff).mean()),
         })
     stats_df = pd.DataFrame(stat_rows)
-    stats_df.to_csv(OUT / "vcsn_site_daily_stats.csv", index=False)
+    stats_df.to_csv(out_dir / "vcsn_site_daily_stats.csv", index=False)
     print(f"Saved {len(daily_df)} daily rows and {len(stats_df)} stats in {time.time()-t0:.1f}s.", flush=True)
     print("\n=== 2013 URBAN DAILY STATS (all 4 variables) ===", flush=True)
     print(stats_df[(stats_df.year == 2013) & (stats_df.point_type == "urban")].to_string(index=False), flush=True)

@@ -180,7 +180,7 @@ def seasonal_resources(cat):
     for nm, col, mk in [("Manapōuri", "#145374", "o"), ("Cobb", "#2f8f6b", "s"), ("Benmore", "#a85a1a", "^")]:
         line = cyc_r.where(cyc_r.site_name == nm, drop=True).squeeze("site")
         ax_r.plot(months, line, color=col, marker=mk, ms=2.8, lw=1.0, label=nm)
-    ax_r.set(xticks=months, xticklabels=m_labels, ylabel="mm d⁻¹", ylim=(0.0, 17.5))
+    ax_r.set(xticks=months, xticklabels=m_labels, ylabel="mm d⁻¹", ylim=(0.0, 19.2))
     ax_r.set_title("o  Monthly site climatology (hydroelectric schemes)", loc="left", fontsize=8.2, weight="semibold", pad=2)
     ax_r.tick_params(labelsize=6.8)
     ax_r.grid(axis="y", alpha=0.22, lw=0.5)

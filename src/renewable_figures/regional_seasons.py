@@ -14,7 +14,7 @@ from scipy.stats import linregress
 
 from .hourly import SOLAR_THRESHOLD, monthly_climatology_counts
 from .regions import label_regional_points, regional_hour_percentages
-from .resources import overview
+from .resources import overview, overview_strip
 from .style import COLOUR, REGION_CODES, RESOURCES, SUN_UNIT, WIND_UNIT, panels, plt, title
 
 MONTHS = tuple(range(1, 13))
@@ -156,9 +156,9 @@ def monthly_resource_cycles(cat):
 
 
 def resources_with_cycles(cat, *, july=False):
-    fig = plt.figure(figsize=(7.2, 8.3), layout="constrained")
-    maps, cycles = fig.subfigures(2, 1, height_ratios=(4.7, 3.6), hspace=0.025)
-    overview(cat, fig=maps)
+    fig = plt.figure(figsize=(7.8, 8.2), layout="constrained")
+    maps, cycles = fig.subfigures(2, 1, height_ratios=(3.65, 4.55), hspace=0.015)
+    overview_strip(cat, fig=maps)
     axes = cycles.subplots(2, 3, sharex=True)
     draw_monthly_cycles(cat, cycles, axes, order=(0, 2, 4, 1, 3, 5), first_panel=5, july=july)
     return fig

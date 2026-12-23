@@ -103,6 +103,85 @@ def solar_examples(cat):
     return fig
 
 
+def overview_strip(cat, fig):
+    """Compact 5-column map row + 3x4 reporting-region key beneath for Figure 3."""
+    p, r = cat.open("physical"), cat.open("regions")
+    names, sites = cat.table("region_names"), cat.table("verified_sites")
+    hydro = cat.table("verified_hydro_sites")
+
+    gs = fig.add_gridspec(2, 5, height_ratios=[1.0, 0.16], hspace=0.01, wspace=0.02)
+    map_axes = [fig.add_subplot(gs[0, i]) for i in range(5)]
+
+    # a: Infrastructure
+    ax = map_axes[0]
+    im_a = draw_map(ax, np.zeros(r.sizes["cell"]), r, ListedColormap(["#e4e7e4"]))
+    for resource, marker, lbl, sz in [("wind", "^", "Wind", 14), ("solar", "o", "Utility solar", 13)]:
+        s = sites[sites.resource == resource]
+        ax.scatter(
+            s.longitude, s.latitude, marker=marker, s=sz,
+            color=COLOUR[resource], edgecolor="white", lw=0.25, label=lbl, zorder=3,
+        )
+    ax.scatter(hydro.longitude, hydro.latitude, marker="s", s=6, color="#3c6356", label="Hydro", zorder=2.5)
+    ax.legend(loc="upper left", fontsize=6.6, handlelength=0.9, borderpad=0.1, labelspacing=0.22, handletextpad=0.3)
+    title(ax, 0, "Infrastructure")
+    sp_a = scale(fig, im_a, ax, " ", "both")
+    sp_a.ax.set_visible(False)
+
+    # b: Reporting regions
+    ax = map_axes[1]
+    palette = ListedColormap(plt.get_cmap("Paired").colors)
+    im_b = draw_map(ax, r.reporting_region, r, palette, (-0.5, 11.5))
+    for row in names.itertuples():
+        ax.text(
+            row.centroid_longitude, row.centroid_latitude, str(row.region_number),
+            ha="center", va="center", fontsize=6.8, weight="bold",
+            bbox=dict(boxstyle="round,pad=.05", lw=0, fc="white", alpha=0.86),
+        )
+    title(ax, 1, "Reporting regions")
+    sp_b = scale(fig, im_b, ax, " ", "both")
+    sp_b.ax.set_visible(False)
+
+    # c–e: Mean wind, shortwave, annual rainfall
+    fields = [
+        (p.wind_speed_100m_mean, "100 m wind", WIND_UNIT, "viridis", (2, 11), [2.5, 5, 7.5, 10]),
+        (p.surface_downward_shortwave_mean, "Shortwave", SUN_UNIT, "inferno", (80, 185), [90, 120, 150, 180]),
+        (p.rainfall_mean * 365.2425, "Annual rainfall", "mm yr⁻¹", "YlGnBu", (400, 5000), [1500, 3000, 4500]),
+    ]
+    for i, (field, label, unit, cmap, limits, ticks) in enumerate(fields):
+        ax = map_axes[2 + i]
+        im = draw_map(ax, field, cmap=cmap, limits=limits)
+        title(ax, i + 2, label)
+        bar = scale(fig, im, ax, unit, "both")
+        bar.set_ticks(ticks)
+        bar.ax.tick_params(labelsize=6.6, length=2.0, pad=1.2)
+        bar.ax.xaxis.label.set_size(7.0)
+
+    for ax in map_axes:
+        ax.set_xlim(166.15, 178.75)
+        ax.set_ylim(-47.45, -34.15)
+        ax.title.set_size(8.0)
+
+    # Compact 3-row x 4-column region key spanning full width beneath the 5 maps
+    key = fig.add_subplot(gs[1, :])
+    key.set_axis_off()
+    col_x = [0.005, 0.205, 0.515, 0.775]
+    name_dx = [0.048, 0.052, 0.054, 0.056]
+    row_y = [0.84, 0.50, 0.16]
+    for idx, row in enumerate(names.itertuples()):
+        c = idx // 3
+        rr = idx % 3
+        x0, y0 = col_x[c], row_y[rr]
+        key.text(
+            x0, y0, f"{row.region_number} {REGION_CODES[row.region_id]}",
+            weight="bold", fontsize=6.8, color="#203038", va="center", ha="left", transform=key.transAxes,
+        )
+        key.text(
+            x0 + name_dx[c], y0, nice_name(row.region_name),
+            fontsize=6.8, color="#222222", va="center", ha="left", transform=key.transAxes,
+        )
+    return fig
+
+
 def overview(cat, *, fig=None):
     p, r = cat.open("physical"), cat.open("regions")
     names, sites = cat.table("region_names"), cat.table("verified_sites")

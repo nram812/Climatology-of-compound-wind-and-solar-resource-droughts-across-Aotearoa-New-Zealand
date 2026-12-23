@@ -319,7 +319,7 @@ def seasonal_frequency_boxes(cat):
             groups = [
                 ("Land", field, "#d8dfe1", 3.70),
                 ("Utility solar", field[solar_cells], "#f1c38d", 2.60),
-                ("Cities (>20k)", field[city_cells], "#c9b5d6", 1.05),
+                ("Urban areas", field[city_cells], "#c9b5d6", 1.05),
             ]
             ylim = (-0.35, 4.35)
             bw = 0.52
@@ -329,7 +329,7 @@ def seasonal_frequency_boxes(cat):
                 ("Land", field, "#d8dfe1", 4.50),
                 ("Wind farms", field[wind_cells], "#8dc0c6", 3.55),
                 ("Utility solar", field[solar_cells], "#f1c38d", 2.60),
-                ("Cities (>20k)", field[city_cells], "#c9b5d6", 1.05),
+                ("Urban areas", field[city_cells], "#c9b5d6", 1.05),
             ]
             ylim = (-0.42, 5.15)
             bw = 0.48
@@ -477,17 +477,20 @@ def operating_boxes(cat):
     wind_names = wind_df["site_name"].to_numpy(dtype=str)
     city_names = cities["site_name"].to_numpy(dtype=str)
 
-    fig, axes = plt.subplots(1, 3, figsize=(8.2, 3.75), layout="constrained", sharey=False)
+    fig, axes_2d = plt.subplots(2, 2, figsize=(7.8, 6.2), layout="constrained", sharey=False)
+    axes = axes_2d.ravel()
     specs = [
         (wind.hours_between_3_and_25m_s_pct, "wind", "a   Wind · 3–25 m s⁻¹", (38, 100),
-         ["Flat Hill", "West Wind", "Te Uku", "Kaiwera Downs", "Mount Stewart"]),
-        (solar.attenuated_solar_daylight_hours_pct, "solar", "b   Solar · 0.20 ≤ k < 0.80", (42, 65),
+         ["Flat Hill", "West Wind", "Te Uku", "Kaiwera Downs", "Mount Stuart"]),
+        (wind.hours_between_12_and_25m_s_pct, "wind", "b   Wind · 12–25 m s⁻¹ (rated power)", (-1, 33),
+         ["Waipipi", "Flat Hill", "Tararua (I–III)", "West Wind", "Kaiwera Downs", "Te Uku"]),
+        (solar.attenuated_solar_daylight_hours_pct, "solar", "c   Solar · 0.20 ≤ k < 0.80", (42, 65),
          ["Invercargill", "Auckland", "Christchurch", "Wellington", "Nelson"]),
-        (solar.near_clear_solar_daylight_hours_pct, "solar", "c   Solar · k ≥ 0.80", (18, 47),
+        (solar.near_clear_solar_daylight_hours_pct, "solar", "d   Solar · k ≥ 0.80", (18, 47),
          ["Nelson", "Wellington", "Christchurch", "Auckland", "Dunedin", "Invercargill"]),
     ]
 
-    for ax, (field, r, label, ylim, callouts) in zip(axes, specs):
+    for idx_p, (ax, (field, r, label, ylim, callouts)) in enumerate(zip(axes, specs)):
         v = field.values
         if r == "wind":
             groups = [
@@ -495,15 +498,15 @@ def operating_boxes(cat):
                 ("Wind farms", v[wind_cells][np.isfinite(v[wind_cells])], "#8dc0c6", 2.0),
             ]
             pts_vals, pts_names, pts_x = v[wind_cells], wind_names, 2.0
-            xlim = (0.5, 3.15)
+            xlim = (0.5, 3.35)
         else:
             groups = [
                 ("NZ land", v[np.isfinite(v)], "#d8dfe1", 1.0),
                 ("Utility\nsolar", v[solar_cells][np.isfinite(v[solar_cells])], "#f1c38d", 2.0),
-                ("Cities\n(>20k)", v[city_cells][np.isfinite(v[city_cells])], "#c9b5d6", 3.0),
+                ("Urban\nareas", v[city_cells][np.isfinite(v[city_cells])], "#c9b5d6", 3.0),
             ]
             pts_vals, pts_names, pts_x = v[city_cells], city_names, 3.0
-            xlim = (0.5, 4.35)
+            xlim = (0.5, 4.45)
 
         for lbl, clean, fc, x in groups:
             ax.boxplot(
@@ -517,7 +520,7 @@ def operating_boxes(cat):
             ax.plot(x, float(np.mean(clean)), "D", ms=3.4, color="#9e4314", zorder=5)
 
         # Plot individual sites/cities slightly offset to the right of the box
-        ax.scatter(np.full(len(pts_vals), pts_x + 0.28), pts_vals, s=11,
+        ax.scatter(np.full(len(pts_vals), pts_x + 0.28), pts_vals, s=12,
                    color="#34495e" if r == "wind" else "#5a3470", alpha=0.52, edgecolor="none", zorder=4)
 
         # Resolve non-overlapping label y-positions for selected callouts
@@ -527,34 +530,34 @@ def operating_boxes(cat):
             if len(m):
                 picks.append((float(pts_vals[m[0]]), nm))
         picks.sort(key=lambda t: t[0])
-        min_gap = (ylim[1] - ylim[0]) * 0.068
+        min_gap = (ylim[1] - ylim[0]) * 0.078
         ys_placed = []
         for yv, nm in picks:
             yt = yv
             if ys_placed and yt - ys_placed[-1] < min_gap:
                 yt = ys_placed[-1] + min_gap
             ys_placed.append(yt)
-        # Shift down slightly if top overflows ylim
         if ys_placed and ys_placed[-1] > ylim[1] - 0.03 * (ylim[1] - ylim[0]):
             shift = ys_placed[-1] - (ylim[1] - 0.03 * (ylim[1] - ylim[0]))
             ys_placed = [y - shift for y in ys_placed]
         for (yv, nm), yt in zip(picks, ys_placed):
-            ax.scatter(pts_x + 0.28, yv, s=20, color="#a83214", edgecolor="white", lw=0.4, zorder=6)
+            ax.scatter(pts_x + 0.28, yv, s=22, color="#a83214", edgecolor="white", lw=0.4, zorder=6)
             ax.annotate(
                 f"{nm} ({yv:.0f}%)",
                 xy=(pts_x + 0.30, yv), xytext=(pts_x + 0.44, yt),
-                fontsize=6.2, color="#1f2d38", va="center", ha="left",
-                arrowprops=dict(arrowstyle="-", color="#7d8a96", lw=0.48, shrinkA=1.0, shrinkB=1.5),
+                fontsize=6.8, color="#1f2d38", va="center", ha="left",
+                arrowprops=dict(arrowstyle="-", color="#7d8a96", lw=0.5, shrinkA=1.0, shrinkB=1.5),
                 zorder=7,
             )
 
         ax.set_xticks([g[3] for g in groups], [g[0] for g in groups])
         ax.set_xlim(*xlim)
         ax.set_ylim(*ylim)
-        ax.set_title(label, loc="left", fontsize=8.8, weight="semibold", pad=5)
-        ax.tick_params(axis="x", labelsize=7.4)
-        ax.tick_params(axis="y", labelsize=7.2)
+        ax.set_title(label, loc="left", fontsize=9.2, weight="semibold", pad=5)
+        ax.tick_params(axis="x", labelsize=7.8)
+        ax.tick_params(axis="y", labelsize=7.5)
         ax.grid(axis="y", alpha=0.22, lw=0.5)
         ax.set_axisbelow(True)
-    axes[0].set_ylabel("Time in operating range (%)", fontsize=8.4)
+    axes_2d[0, 0].set_ylabel("Half-hours in wind range (%)", fontsize=8.4)
+    axes_2d[1, 0].set_ylabel("Daylight hours in solar range (%)", fontsize=8.4)
     return fig

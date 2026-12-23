@@ -65,6 +65,7 @@ datasets:
   vcsn_points: [nzra, nzra_vcsn_diagnostic_daily.parquet]
   verified_sites: [local, verified_wind_solar_sites.csv]
   verified_hydro_sites: [local, verified_hydro_sites.csv]
+  nz_renewable_sites: [local, nz_renewable_sites.csv]
   verified_hydro_rainfall: [local, verified_hydro_rainfall.parquet]
   nz_cities_towns: [local, nz_cities_towns.csv]
   verified_site_daily: [local, verified_site_daily.nc]
